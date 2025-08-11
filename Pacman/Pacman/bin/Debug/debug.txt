@@ -1,0 +1,2917 @@
+Blinky : Stil 7-9 -> LR count: 2 decision = Links
+Pinky : Stil 9-8 -> R count: 1 decision = Rechts
+Clyde : Stil 9-10 -> L count: 1 decision = Links
+Blinky : Links 7-8 -> 
+Inky : Stil 8-9 -> LRBO count: 4 decision = Links
+Blinky : Links 7-7 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Inky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Boven
+Blinky : Links 7-6 -> 
+Pinky : Stil 7-9 -> LR count: 2 decision = Links
+Inky : Stil 7-9 -> LR count: 2 decision = Links
+Clyde : Stil 7-9 -> LR count: 2 decision = Links
+Blinky : Links 7-5 -> 
+Pinky : Links 7-8 -> 
+Inky : Links 7-8 -> 
+Clyde : Links 7-8 -> 
+Blinky : Stil 7-4 -> LBO count: 3 decision = Boven
+Pinky : Links 7-7 -> 
+Inky : Links 7-7 -> 
+Clyde : Links 7-7 -> 
+Blinky : Boven 6-4 -> 
+Pinky : Links 7-6 -> 
+Inky : Links 7-6 -> 
+Clyde : Links 7-6 -> 
+Blinky : Stil 5-4 -> LB count: 2 decision = Links
+Pinky : Links 7-5 -> 
+Inky : Links 7-5 -> 
+Clyde : Links 7-5 -> 
+Blinky : Links 5-3 -> 
+Pinky : Stil 7-4 -> LBO count: 3 decision = Boven
+Inky : Stil 7-4 -> LBO count: 3 decision = Boven
+Clyde : Stil 7-4 -> LBO count: 3 decision = Boven
+Blinky : Links 5-2 -> 
+Pinky : Boven 6-4 -> 
+Inky : Boven 6-4 -> 
+Clyde : Boven 6-4 -> 
+Blinky : Links 5-1 -> 
+Pinky : Stil 5-4 -> LB count: 2 decision = Links
+Inky : Stil 5-4 -> LB count: 2 decision = Links
+Clyde : Stil 5-4 -> LB count: 2 decision = Links
+Blinky : Stil 5-1 -> B count: 1 decision = Boven
+Pinky : Links 5-3 -> 
+Inky : Links 5-3 -> 
+Clyde : Links 5-3 -> 
+Blinky : Boven 4-1 -> 
+Pinky : Links 5-2 -> 
+Inky : Links 5-2 -> 
+Clyde : Links 5-2 -> 
+Blinky : Stil 3-1 -> RB count: 2 decision = Rechts
+Pinky : Links 5-1 -> 
+Inky : Links 5-1 -> 
+Clyde : Links 5-1 -> 
+Blinky : Rechts 3-2 -> 
+Pinky : Stil 5-1 -> B count: 1 decision = Boven
+Inky : Stil 5-1 -> B count: 1 decision = Boven
+Clyde : Stil 5-1 -> B count: 1 decision = Boven
+Blinky : Rechts 3-3 -> 
+Pinky : Boven 4-1 -> 
+Inky : Boven 4-1 -> 
+Clyde : Boven 4-1 -> 
+Blinky : Stil 3-4 -> RBO count: 3 decision = Boven
+Pinky : Stil 3-1 -> RB count: 2 decision = Boven
+Inky : Stil 3-1 -> RB count: 2 decision = Boven
+Clyde : Stil 3-1 -> RB count: 2 decision = Boven
+Blinky : Boven 2-4 -> 
+Pinky : Boven 2-1 -> 
+Inky : Boven 2-1 -> 
+Clyde : Boven 2-1 -> 
+Blinky : Stil 1-4 -> LR count: 2 decision = Rechts
+Pinky : Boven 1-1 -> 
+Inky : Boven 1-1 -> 
+Clyde : Boven 1-1 -> 
+Blinky : Rechts 1-5 -> 
+Pinky : Stil 1-1 -> R count: 1 decision = Rechts
+Inky : Stil 1-1 -> R count: 1 decision = Rechts
+Clyde : Stil 1-1 -> R count: 1 decision = Rechts
+Blinky : Rechts 1-6 -> 
+Pinky : Rechts 1-2 -> 
+Inky : Rechts 1-2 -> 
+Clyde : Rechts 1-2 -> 
+Blinky : Rechts 1-7 -> 
+Pinky : Rechts 1-3 -> 
+Inky : Rechts 1-3 -> 
+Clyde : Rechts 1-3 -> 
+Blinky : Stil 1-8 -> BO count: 2 decision = Boven
+Pinky : Stil 1-4 -> RO count: 2 decision = Onder
+Inky : Stil 1-4 -> RO count: 2 decision = Onder
+Clyde : Stil 1-4 -> RO count: 2 decision = Onder
+Pinky : Onder 2-4 -> 
+Inky : Onder 2-4 -> 
+Clyde : Onder 2-4 -> 
+Blinky : Boven 20-8 -> 
+Pinky : Stil 3-4 -> LRO count: 3 decision = Rechts
+Inky : Stil 3-4 -> LRO count: 3 decision = Rechts
+Clyde : Stil 3-4 -> LRO count: 3 decision = Rechts
+Blinky : Stil 19-8 -> RB count: 2 decision = Boven
+Pinky : Rechts 3-5 -> 
+Inky : Rechts 3-5 -> 
+Clyde : Rechts 3-5 -> 
+Blinky : Stil 7-9 -> LR count: 2 decision = Links
+Pinky : Stil 9-8 -> R count: 1 decision = Rechts
+Clyde : Stil 9-10 -> L count: 1 decision = Links
+Blinky : Links 7-8 -> 
+Inky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Links 7-7 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Inky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Links 7-6 -> 
+Blinky : Links 7-5 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Stil 7-4 -> LBO count: 3 decision = Onder
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Links
+Inky : Stil 8-9 -> LRBO count: 4 decision = Links
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Links
+Blinky : Onder 8-4 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Inky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Boven
+Blinky : Stil 9-4 -> LO count: 2 decision = Links
+Pinky : Stil 7-9 -> LR count: 2 decision = Rechts
+Inky : Stil 7-9 -> LR count: 2 decision = Rechts
+Clyde : Stil 7-9 -> LR count: 2 decision = Rechts
+Blinky : Links 9-3 -> 
+Pinky : Stil 7-10 -> RB count: 2 decision = Boven
+Inky : Stil 7-10 -> RB count: 2 decision = Boven
+Clyde : Stil 7-10 -> RB count: 2 decision = Boven
+Blinky : Links 9-2 -> 
+Pinky : Boven 6-10 -> 
+Inky : Boven 6-10 -> 
+Clyde : Boven 6-10 -> 
+Blinky : Links 9-1 -> 
+Pinky : Boven 5-10 -> 
+Inky : Boven 5-10 -> 
+Clyde : Boven 5-10 -> 
+Blinky : Stil 9-1 -> O count: 1 decision = Onder
+Pinky : Stil 5-10 -> R count: 1 decision = Rechts
+Inky : Stil 5-10 -> R count: 1 decision = Rechts
+Clyde : Stil 5-10 -> R count: 1 decision = Rechts
+Blinky : Stil 10-1 -> LO count: 2 decision = Onder
+Pinky : Rechts 5-11 -> 
+Inky : Rechts 5-11 -> 
+Clyde : Rechts 5-11 -> 
+Blinky : Onder 11-1 -> 
+Pinky : Rechts 5-12 -> 
+Inky : Rechts 5-12 -> 
+Clyde : Rechts 5-12 -> 
+Blinky : Stil 11-1 -> R count: 1 decision = Rechts
+Pinky : Stil 5-12 -> B count: 1 decision = Boven
+Inky : Stil 5-12 -> B count: 1 decision = Boven
+Clyde : Stil 5-12 -> B count: 1 decision = Boven
+Blinky : Rechts 11-2 -> 
+Pinky : Boven 4-12 -> 
+Inky : Boven 4-12 -> 
+Clyde : Boven 4-12 -> 
+Blinky : Stil 11-2 -> O count: 1 decision = Onder
+Pinky : Boven 3-12 -> 
+Inky : Boven 3-12 -> 
+Clyde : Boven 3-12 -> 
+Blinky : Onder 12-2 -> 
+Pinky : Stil 3-12 -> R count: 1 decision = Rechts
+Inky : Stil 3-12 -> R count: 1 decision = Rechts
+Clyde : Stil 3-12 -> R count: 1 decision = Rechts
+Blinky : Stil 13-2 -> LR count: 2 decision = Links
+Pinky : Stil 3-13 -> RB count: 2 decision = Rechts
+Inky : Stil 3-13 -> RB count: 2 decision = Rechts
+Clyde : Stil 3-13 -> RB count: 2 decision = Rechts
+Blinky : Links 13-1 -> 
+Pinky : Stil 3-14 -> RO count: 2 decision = Rechts
+Inky : Stil 3-14 -> RO count: 2 decision = Rechts
+Clyde : Stil 3-14 -> RO count: 2 decision = Rechts
+Blinky : Stil 13-1 -> O count: 1 decision = Onder
+Pinky : Rechts 3-15 -> 
+Inky : Rechts 3-15 -> 
+Clyde : Rechts 3-15 -> 
+Blinky : Onder 14-1 -> 
+Pinky : Rechts 3-16 -> 
+Inky : Rechts 3-16 -> 
+Clyde : Rechts 3-16 -> 
+Blinky : Onder 15-1 -> 
+Pinky : Stil 3-17 -> BO count: 2 decision = Onder
+Inky : Stil 3-17 -> BO count: 2 decision = Onder
+Clyde : Stil 3-17 -> BO count: 2 decision = Onder
+Blinky : Stil 15-1 -> R count: 1 decision = Rechts
+Pinky : Onder 4-17 -> 
+Inky : Onder 4-17 -> 
+Clyde : Onder 4-17 -> 
+Blinky : Rechts 15-2 -> 
+Pinky : Onder 5-17 -> 
+Inky : Onder 5-17 -> 
+Clyde : Onder 5-17 -> 
+Blinky : Rechts 15-3 -> 
+Pinky : Stil 5-17 -> L count: 1 decision = Links
+Inky : Stil 5-17 -> L count: 1 decision = Links
+Clyde : Stil 5-17 -> L count: 1 decision = Links
+Blinky : Stil 15-4 -> RO count: 2 decision = Rechts
+Pinky : Links 5-16 -> 
+Inky : Links 5-16 -> 
+Clyde : Links 5-16 -> 
+Blinky : Rechts 15-5 -> 
+Pinky : Links 5-15 -> 
+Inky : Links 5-15 -> 
+Clyde : Links 5-15 -> 
+Blinky : Stil 15-6 -> RO count: 2 decision = Rechts
+Pinky : Stil 5-14 -> BO count: 2 decision = Onder
+Inky : Stil 5-14 -> BO count: 2 decision = Onder
+Clyde : Stil 5-14 -> BO count: 2 decision = Onder
+Blinky : Rechts 15-7 -> 
+Pinky : Onder 6-14 -> 
+Inky : Onder 6-14 -> 
+Clyde : Onder 6-14 -> 
+Blinky : Stil 15-8 -> RB count: 2 decision = Boven
+Pinky : Onder 7-14 -> 
+Inky : Onder 7-14 -> 
+Clyde : Onder 7-14 -> 
+Blinky : Boven 14-8 -> 
+Pinky : Onder 8-14 -> 
+Inky : Onder 8-14 -> 
+Clyde : Onder 8-14 -> 
+Blinky : Boven 13-8 -> 
+Pinky : Stil 9-14 -> RO count: 2 decision = Onder
+Inky : Stil 9-14 -> RO count: 2 decision = Onder
+Clyde : Stil 9-14 -> RO count: 2 decision = Onder
+Blinky : Stil 13-8 -> L count: 1 decision = Links
+Pinky : Onder 10-14 -> 
+Inky : Onder 10-14 -> 
+Clyde : Onder 10-14 -> 
+Blinky : Links 13-7 -> 
+Pinky : Onder 11-14 -> 
+Inky : Onder 11-14 -> 
+Clyde : Onder 11-14 -> 
+Blinky : Links 13-6 -> 
+Pinky : Onder 12-14 -> 
+Inky : Onder 12-14 -> 
+Clyde : Onder 12-14 -> 
+Blinky : Links 13-5 -> 
+Pinky : Stil 13-14 -> LRO count: 3 decision = Onder
+Inky : Stil 13-14 -> LRO count: 3 decision = Onder
+Clyde : Stil 13-14 -> LRO count: 3 decision = Onder
+Blinky : Stil 13-4 -> LB count: 2 decision = Boven
+Pinky : Onder 14-14 -> 
+Inky : Onder 14-14 -> 
+Clyde : Onder 14-14 -> 
+Blinky : Boven 12-4 -> 
+Pinky : Stil 15-14 -> LO count: 2 decision = Onder
+Inky : Stil 15-14 -> LO count: 2 decision = Onder
+Clyde : Stil 15-14 -> LO count: 2 decision = Onder
+Blinky : Boven 11-4 -> 
+Pinky : Onder 16-14 -> 
+Inky : Onder 16-14 -> 
+Clyde : Onder 16-14 -> 
+Blinky : Boven 10-4 -> 
+Pinky : Stil 17-14 -> RO count: 2 decision = Rechts
+Inky : Stil 17-14 -> RO count: 2 decision = Rechts
+Clyde : Stil 17-14 -> RO count: 2 decision = Rechts
+Blinky : Stil 9-4 -> LB count: 2 decision = Boven
+Pinky : Rechts 17-15 -> 
+Inky : Rechts 17-15 -> 
+Clyde : Rechts 17-15 -> 
+Blinky : Boven 8-4 -> 
+Pinky : Stil 17-16 -> RB count: 2 decision = Rechts
+Inky : Stil 17-16 -> RB count: 2 decision = Rechts
+Clyde : Stil 17-16 -> RB count: 2 decision = Rechts
+Blinky : Stil 7-4 -> LRB count: 3 decision = Boven
+Pinky : Rechts 17-17 -> 
+Inky : Rechts 17-17 -> 
+Clyde : Rechts 17-17 -> 
+Blinky : Boven 6-4 -> 
+Pinky : Stil 17-17 -> O count: 1 decision = Onder
+Inky : Stil 17-17 -> O count: 1 decision = Onder
+Clyde : Stil 17-17 -> O count: 1 decision = Onder
+Blinky : Stil 5-4 -> LB count: 2 decision = Boven
+Pinky : Onder 18-17 -> 
+Inky : Onder 18-17 -> 
+Clyde : Onder 18-17 -> 
+Blinky : Boven 4-4 -> 
+Pinky : Onder 19-17 -> 
+Inky : Onder 19-17 -> 
+Clyde : Onder 19-17 -> 
+Blinky : Stil 3-4 -> LRB count: 3 decision = Rechts
+Pinky : Stil 19-17 -> L count: 1 decision = Links
+Inky : Stil 19-17 -> L count: 1 decision = Links
+Clyde : Stil 19-17 -> L count: 1 decision = Links
+Blinky : Rechts 3-5 -> 
+Pinky : Links 19-16 -> 
+Inky : Links 19-16 -> 
+Clyde : Links 19-16 -> 
+Blinky : Stil 3-6 -> RO count: 2 decision = Rechts
+Pinky : Links 19-15 -> 
+Inky : Links 19-15 -> 
+Clyde : Links 19-15 -> 
+Blinky : Rechts 3-7 -> 
+Pinky : Stil 19-14 -> LB count: 2 decision = Boven
+Inky : Stil 19-14 -> LB count: 2 decision = Boven
+Clyde : Stil 19-14 -> LB count: 2 decision = Boven
+Blinky : Stil 3-8 -> RB count: 2 decision = Boven
+Pinky : Boven 18-14 -> 
+Inky : Boven 18-14 -> 
+Clyde : Boven 18-14 -> 
+Blinky : Boven 2-8 -> 
+Pinky : Stil 17-14 -> RB count: 2 decision = Boven
+Inky : Stil 17-14 -> RB count: 2 decision = Boven
+Clyde : Stil 17-14 -> RB count: 2 decision = Boven
+Blinky : Stil 1-8 -> LB count: 2 decision = Links
+Pinky : Boven 16-14 -> 
+Inky : Boven 16-14 -> 
+Clyde : Boven 16-14 -> 
+Blinky : Links 1-7 -> 
+Pinky : Stil 15-14 -> LB count: 2 decision = Links
+Inky : Stil 15-14 -> LB count: 2 decision = Links
+Clyde : Stil 15-14 -> LB count: 2 decision = Links
+Blinky : Links 1-6 -> 
+Pinky : Links 15-13 -> 
+Inky : Links 15-13 -> 
+Clyde : Links 15-13 -> 
+Blinky : Links 1-5 -> 
+Pinky : Stil 15-12 -> LO count: 2 decision = Onder
+Inky : Stil 15-12 -> LO count: 2 decision = Onder
+Clyde : Stil 15-12 -> LO count: 2 decision = Onder
+Blinky : Stil 1-4 -> LO count: 2 decision = Onder
+Pinky : Onder 16-12 -> 
+Inky : Onder 16-12 -> 
+Clyde : Onder 16-12 -> 
+Blinky : Onder 2-4 -> 
+Pinky : Onder 17-12 -> 
+Inky : Onder 17-12 -> 
+Clyde : Onder 17-12 -> 
+Blinky : Stil 3-4 -> LRO count: 3 decision = Onder
+Pinky : Stil 17-12 -> L count: 1 decision = Links
+Inky : Stil 17-12 -> L count: 1 decision = Links
+Clyde : Stil 17-12 -> L count: 1 decision = Links
+Blinky : Onder 4-4 -> 
+Pinky : Links 17-11 -> 
+Inky : Links 17-11 -> 
+Clyde : Links 17-11 -> 
+Blinky : Stil 5-4 -> LO count: 2 decision = Links
+Pinky : Links 17-10 -> 
+Inky : Links 17-10 -> 
+Clyde : Links 17-10 -> 
+Blinky : Links 5-3 -> 
+Pinky : Stil 17-10 -> O count: 1 decision = Onder
+Inky : Stil 17-10 -> O count: 1 decision = Onder
+Clyde : Stil 17-10 -> O count: 1 decision = Onder
+Blinky : Links 5-2 -> 
+Pinky : Onder 18-10 -> 
+Inky : Onder 18-10 -> 
+Clyde : Onder 18-10 -> 
+Blinky : Links 5-1 -> 
+Pinky : Stil 19-10 -> LR count: 2 decision = Links
+Inky : Stil 19-10 -> LR count: 2 decision = Links
+Clyde : Stil 19-10 -> LR count: 2 decision = Links
+Blinky : Stil 5-1 -> B count: 1 decision = Boven
+Pinky : Links 19-9 -> 
+Inky : Links 19-9 -> 
+Clyde : Links 19-9 -> 
+Blinky : Boven 4-1 -> 
+Pinky : Stil 19-8 -> BO count: 2 decision = Boven
+Inky : Stil 19-8 -> BO count: 2 decision = Boven
+Clyde : Stil 19-8 -> BO count: 2 decision = Boven
+Blinky : Stil 3-1 -> RB count: 2 decision = Rechts
+Pinky : Boven 18-8 -> 
+Inky : Boven 18-8 -> 
+Clyde : Boven 18-8 -> 
+Blinky : Rechts 3-2 -> 
+Pinky : Boven 17-8 -> 
+Inky : Boven 17-8 -> 
+Clyde : Boven 17-8 -> 
+Blinky : Rechts 3-3 -> 
+Pinky : Stil 17-8 -> L count: 1 decision = Links
+Inky : Stil 17-8 -> L count: 1 decision = Links
+Clyde : Stil 17-8 -> L count: 1 decision = Links
+Blinky : Stil 3-4 -> RBO count: 3 decision = Boven
+Pinky : Links 17-7 -> 
+Inky : Links 17-7 -> 
+Clyde : Links 17-7 -> 
+Blinky : Boven 2-4 -> 
+Pinky : Links 17-6 -> 
+Inky : Links 17-6 -> 
+Clyde : Links 17-6 -> 
+Blinky : Stil 1-4 -> LR count: 2 decision = Links
+Pinky : Stil 17-6 -> B count: 1 decision = Boven
+Inky : Stil 17-6 -> B count: 1 decision = Boven
+Clyde : Stil 17-6 -> B count: 1 decision = Boven
+Blinky : Links 1-3 -> 
+Pinky : Boven 16-6 -> 
+Inky : Boven 16-6 -> 
+Clyde : Boven 16-6 -> 
+Blinky : Links 1-2 -> 
+Pinky : Stil 15-6 -> LR count: 2 decision = Rechts
+Inky : Stil 15-6 -> LR count: 2 decision = Rechts
+Clyde : Stil 15-6 -> LR count: 2 decision = Rechts
+Blinky : Links 1-1 -> 
+Pinky : Rechts 15-7 -> 
+Inky : Rechts 15-7 -> 
+Clyde : Rechts 15-7 -> 
+Blinky : Stil 1-1 -> O count: 1 decision = Onder
+Pinky : Stil 15-8 -> RB count: 2 decision = Rechts
+Clyde : Stil 9-10 -> L count: 1 decision = Links
+Blinky : Onder 7-9 -> 
+Pinky : Rechts 9-8 -> 
+Inky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Stil 7-9 -> LR count: 2 decision = Links
+Inky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Boven
+Blinky : Links 7-8 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Inky : Stil 7-9 -> LR count: 2 decision = Rechts
+Clyde : Stil 7-9 -> LR count: 2 decision = Rechts
+Blinky : Links 7-7 -> 
+Pinky : Stil 7-9 -> LR count: 2 decision = Rechts
+Inky : Stil 7-10 -> RB count: 2 decision = Rechts
+Clyde : Stil 7-10 -> RB count: 2 decision = Rechts
+Blinky : Links 7-6 -> 
+Pinky : Stil 7-10 -> RB count: 2 decision = Rechts
+Inky : Rechts 7-11 -> 
+Clyde : Rechts 7-11 -> 
+Blinky : Links 7-5 -> 
+Pinky : Rechts 7-11 -> 
+Inky : Rechts 7-12 -> 
+Clyde : Rechts 7-12 -> 
+Blinky : Stil 7-4 -> LBO count: 3 decision = Boven
+Pinky : Rechts 7-12 -> 
+Inky : Stil 7-12 -> O count: 1 decision = Onder
+Clyde : Stil 7-12 -> O count: 1 decision = Onder
+Blinky : Boven 6-4 -> 
+Pinky : Stil 7-12 -> O count: 1 decision = Onder
+Inky : Onder 8-12 -> 
+Clyde : Onder 8-12 -> 
+Blinky : Stil 5-4 -> LB count: 2 decision = Boven
+Pinky : Onder 8-12 -> 
+Inky : Onder 9-12 -> 
+Clyde : Onder 9-12 -> 
+Blinky : Boven 4-4 -> 
+Pinky : Onder 9-12 -> 
+Inky : Onder 10-12 -> 
+Clyde : Onder 10-12 -> 
+Blinky : Stil 3-4 -> LRB count: 3 decision = Rechts
+Pinky : Onder 10-12 -> 
+Inky : Onder 11-12 -> 
+Clyde : Onder 11-12 -> 
+Blinky : Rechts 3-5 -> 
+Pinky : Onder 11-12 -> 
+Inky : Stil 11-12 -> L count: 1 decision = Links
+Clyde : Stil 11-12 -> L count: 1 decision = Links
+Blinky : Stil 3-6 -> RO count: 2 decision = Onder
+Pinky : Stil 11-12 -> L count: 1 decision = Links
+Inky : Links 11-11 -> 
+Clyde : Links 11-11 -> 
+Blinky : Onder 4-6 -> 
+Pinky : Links 11-11 -> 
+Inky : Stil 11-10 -> LO count: 2 decision = Onder
+Clyde : Stil 11-10 -> LO count: 2 decision = Onder
+Blinky : Onder 5-6 -> 
+Pinky : Stil 11-10 -> LO count: 2 decision = Onder
+Inky : Onder 12-10 -> 
+Clyde : Onder 12-10 -> 
+Blinky : Stil 5-6 -> R count: 1 decision = Rechts
+Pinky : Onder 12-10 -> 
+Inky : Stil 13-10 -> RO count: 2 decision = Onder
+Clyde : Stil 13-10 -> RO count: 2 decision = Onder
+Blinky : Rechts 5-7 -> 
+Pinky : Stil 13-10 -> RO count: 2 decision = Onder
+Inky : Onder 14-10 -> 
+Clyde : Onder 14-10 -> 
+Blinky : Rechts 5-8 -> 
+Pinky : Onder 14-10 -> 
+Inky : Stil 15-10 -> LR count: 2 decision = Rechts
+Clyde : Stil 15-10 -> LR count: 2 decision = Rechts
+Blinky : Stil 5-8 -> L count: 1 decision = Links
+Pinky : Stil 15-10 -> LR count: 2 decision = Rechts
+Inky : Rechts 15-11 -> 
+Clyde : Rechts 15-11 -> 
+Blinky : Links 5-7 -> 
+Pinky : Rechts 15-11 -> 
+Inky : Stil 15-12 -> RO count: 2 decision = Rechts
+Clyde : Stil 15-12 -> RO count: 2 decision = Rechts
+Blinky : Links 5-6 -> 
+Pinky : Stil 15-12 -> RO count: 2 decision = Rechts
+Inky : Rechts 15-13 -> 
+Clyde : Rechts 15-13 -> 
+Blinky : Stil 5-6 -> B count: 1 decision = Boven
+Pinky : Rechts 15-13 -> 
+Inky : Stil 15-14 -> BO count: 2 decision = Boven
+Clyde : Stil 15-14 -> BO count: 2 decision = Boven
+Blinky : Boven 4-6 -> 
+Pinky : Stil 15-14 -> BO count: 2 decision = Boven
+Inky : Boven 14-14 -> 
+Clyde : Boven 14-14 -> 
+Blinky : Stil 3-6 -> LR count: 2 decision = Links
+Pinky : Boven 14-14 -> 
+Inky : Stil 13-14 -> LRB count: 3 decision = Boven
+Clyde : Stil 13-14 -> LRB count: 3 decision = Boven
+Blinky : Links 3-5 -> 
+Pinky : Stil 13-14 -> LRB count: 3 decision = Boven
+Inky : Boven 12-14 -> 
+Clyde : Boven 12-14 -> 
+Blinky : Stil 3-4 -> LBO count: 3 decision = Boven
+Pinky : Boven 12-14 -> 
+Inky : Boven 11-14 -> 
+Clyde : Boven 11-14 -> 
+Blinky : Boven 2-4 -> 
+Pinky : Boven 11-14 -> 
+Inky : Boven 10-14 -> 
+Clyde : Boven 10-14 -> 
+Blinky : Stil 1-4 -> LR count: 2 decision = Rechts
+Pinky : Boven 10-14 -> 
+Inky : Stil 9-14 -> RB count: 2 decision = Rechts
+Clyde : Stil 9-14 -> RB count: 2 decision = Rechts
+Blinky : Rechts 1-5 -> 
+Pinky : Stil 9-14 -> RB count: 2 decision = Rechts
+Inky : Rechts 9-15 -> 
+Clyde : Rechts 9-15 -> 
+Blinky : Rechts 1-6 -> 
+Pinky : Rechts 9-15 -> 
+Inky : Rechts 9-16 -> 
+Clyde : Rechts 9-16 -> 
+Blinky : Rechts 1-7 -> 
+Pinky : Rechts 9-16 -> 
+Inky : Rechts 9-17 -> 
+Clyde : Rechts 9-17 -> 
+Blinky : Stil 1-8 -> BO count: 2 decision = Onder
+Pinky : Rechts 9-17 -> 
+Inky : Stil 9-17 -> O count: 1 decision = Onder
+Clyde : Stil 9-17 -> O count: 1 decision = Onder
+Blinky : Onder 2-8 -> 
+Pinky : Stil 9-17 -> O count: 1 decision = Onder
+Inky : Stil 10-17 -> RO count: 2 decision = Rechts
+Clyde : Stil 10-17 -> RO count: 2 decision = Rechts
+Blinky : Stil 3-8 -> LR count: 2 decision = Links
+Pinky : Stil 10-17 -> RO count: 2 decision = Rechts
+Blinky : Links 3-7 -> 
+Inky : Rechts 10-0 -> 
+Clyde : Rechts 10-0 -> 
+Blinky : Stil 3-6 -> LO count: 2 decision = Links
+Pinky : Rechts 10-0 -> 
+Inky : Stil 10-1 -> BO count: 2 decision = Boven
+Clyde : Stil 10-1 -> BO count: 2 decision = Boven
+Blinky : Links 3-5 -> 
+Pinky : Stil 10-1 -> BO count: 2 decision = Boven
+Inky : Boven 9-1 -> 
+Clyde : Boven 9-1 -> 
+Blinky : Stil 3-4 -> LBO count: 3 decision = Onder
+Pinky : Boven 9-1 -> 
+Inky : Stil 9-1 -> R count: 1 decision = Rechts
+Clyde : Stil 9-1 -> R count: 1 decision = Rechts
+Blinky : Onder 4-4 -> 
+Pinky : Stil 9-1 -> R count: 1 decision = Rechts
+Inky : Rechts 9-2 -> 
+Clyde : Rechts 9-2 -> 
+Blinky : Stil 5-4 -> LO count: 2 decision = Links
+Pinky : Rechts 9-2 -> 
+Inky : Rechts 9-3 -> 
+Clyde : Rechts 9-3 -> 
+Blinky : Links 5-3 -> 
+Pinky : Rechts 9-3 -> 
+Inky : Stil 9-4 -> BO count: 2 decision = Onder
+Clyde : Stil 9-4 -> BO count: 2 decision = Onder
+Blinky : Links 5-2 -> 
+Pinky : Stil 9-4 -> BO count: 2 decision = Onder
+Inky : Onder 10-4 -> 
+Clyde : Onder 10-4 -> 
+Blinky : Links 5-1 -> 
+Pinky : Onder 10-4 -> 
+Inky : Onder 11-4 -> 
+Clyde : Onder 11-4 -> 
+Blinky : Stil 5-1 -> B count: 1 decision = Boven
+Pinky : Onder 11-4 -> 
+Inky : Onder 12-4 -> 
+Clyde : Onder 12-4 -> 
+Blinky : Boven 4-1 -> 
+Pinky : Onder 12-4 -> 
+Inky : Stil 13-4 -> LR count: 2 decision = Rechts
+Clyde : Stil 13-4 -> LR count: 2 decision = Rechts
+Blinky : Stil 3-1 -> RB count: 2 decision = Rechts
+Pinky : Stil 13-4 -> LR count: 2 decision = Rechts
+Inky : Rechts 13-5 -> 
+Clyde : Rechts 13-5 -> 
+Blinky : Rechts 3-2 -> 
+Pinky : Rechts 13-5 -> 
+Inky : Rechts 13-6 -> 
+Clyde : Rechts 13-6 -> 
+Blinky : Rechts 3-3 -> 
+Pinky : Rechts 13-6 -> 
+Inky : Rechts 13-7 -> 
+Clyde : Rechts 13-7 -> 
+Blinky : Stil 3-4 -> RBO count: 3 decision = Boven
+Pinky : Rechts 13-7 -> 
+Inky : Rechts 13-8 -> 
+Clyde : Rechts 13-8 -> 
+Blinky : Boven 2-4 -> 
+Pinky : Rechts 13-8 -> 
+Inky : Stil 13-8 -> O count: 1 decision = Onder
+Clyde : Stil 13-8 -> O count: 1 decision = Onder
+Blinky : Stil 1-4 -> LR count: 2 decision = Links
+Pinky : Stil 13-8 -> O count: 1 decision = Onder
+Inky : Onder 14-8 -> 
+Clyde : Onder 14-8 -> 
+Blinky : Links 1-3 -> 
+Pinky : Onder 14-8 -> 
+Inky : Stil 15-8 -> LR count: 2 decision = Rechts
+Clyde : Stil 9-10 -> L count: 1 decision = Links
+Blinky : Links 7-9 -> 
+Pinky : Stil 9-8 -> R count: 1 decision = Rechts
+Blinky : Links 7-8 -> 
+Inky : Rechts 8-9 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Links 7-7 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Inky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Links 7-6 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Links
+Blinky : Links 7-5 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Links
+Inky : Stil 8-9 -> LRBO count: 4 decision = Links
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Stil 7-4 -> LBO count: 3 decision = Onder
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Inky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Onder 8-4 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Boven
+Blinky : Stil 9-4 -> LO count: 2 decision = Onder
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Inky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Clyde : Stil 7-9 -> LR count: 2 decision = Links
+Blinky : Onder 10-4 -> 
+Pinky : Stil 7-9 -> LR count: 2 decision = Links
+Inky : Stil 7-9 -> LR count: 2 decision = Links
+Clyde : Links 7-8 -> 
+Blinky : Onder 11-4 -> 
+Pinky : Links 7-8 -> 
+Inky : Links 7-8 -> 
+Clyde : Links 7-7 -> 
+Blinky : Onder 12-4 -> 
+Pinky : Links 7-7 -> 
+Inky : Links 7-7 -> 
+Clyde : Links 7-6 -> 
+Blinky : Stil 13-4 -> LR count: 2 decision = Links
+Pinky : Links 7-6 -> 
+Inky : Links 7-6 -> 
+Clyde : Links 7-5 -> 
+Blinky : Links 13-3 -> 
+Pinky : Links 7-5 -> 
+Inky : Links 7-5 -> 
+Clyde : Stil 7-4 -> LBO count: 3 decision = Onder
+Blinky : Stil 13-2 -> LB count: 2 decision = Boven
+Pinky : Stil 7-4 -> LBO count: 3 decision = Onder
+Inky : Stil 7-4 -> LBO count: 3 decision = Onder
+Clyde : Onder 8-4 -> 
+Blinky : Boven 12-2 -> 
+Pinky : Onder 8-4 -> 
+Inky : Onder 8-4 -> 
+Clyde : Stil 9-4 -> LO count: 2 decision = Onder
+Blinky : Boven 11-2 -> 
+Pinky : Stil 9-4 -> LO count: 2 decision = Onder
+Inky : Stil 9-4 -> LO count: 2 decision = Onder
+Clyde : Onder 10-4 -> 
+Blinky : Stil 11-2 -> L count: 1 decision = Links
+Pinky : Onder 10-4 -> 
+Inky : Onder 10-4 -> 
+Clyde : Onder 11-4 -> 
+Blinky : Links 11-1 -> 
+Pinky : Onder 11-4 -> 
+Inky : Onder 11-4 -> 
+Clyde : Onder 12-4 -> 
+Blinky : Stil 11-1 -> B count: 1 decision = Boven
+Pinky : Onder 12-4 -> 
+Inky : Onder 12-4 -> 
+Clyde : Stil 13-4 -> LR count: 2 decision = Links
+Blinky : Stil 10-1 -> LB count: 2 decision = Boven
+Pinky : Stil 13-4 -> LR count: 2 decision = Links
+Inky : Stil 13-4 -> LR count: 2 decision = Links
+Clyde : Links 13-3 -> 
+Blinky : Boven 9-1 -> 
+Pinky : Links 13-3 -> 
+Inky : Links 13-3 -> 
+Clyde : Stil 13-2 -> LB count: 2 decision = Links
+Blinky : Stil 9-1 -> R count: 1 decision = Rechts
+Pinky : Stil 13-2 -> LB count: 2 decision = Links
+Inky : Stil 13-2 -> LB count: 2 decision = Links
+Clyde : Links 13-1 -> 
+Blinky : Rechts 9-2 -> 
+Pinky : Links 13-1 -> 
+Inky : Links 13-1 -> 
+Clyde : Stil 13-1 -> O count: 1 decision = Onder
+Blinky : Rechts 9-3 -> 
+Pinky : Stil 13-1 -> O count: 1 decision = Onder
+Inky : Stil 13-1 -> O count: 1 decision = Onder
+Clyde : Onder 14-1 -> 
+Blinky : Stil 9-4 -> BO count: 2 decision = Boven
+Pinky : Onder 14-1 -> 
+Inky : Onder 14-1 -> 
+Clyde : Onder 15-1 -> 
+Blinky : Boven 8-4 -> 
+Pinky : Onder 15-1 -> 
+Inky : Onder 15-1 -> 
+Clyde : Stil 15-1 -> R count: 1 decision = Rechts
+Blinky : Stil 7-4 -> LRB count: 3 decision = Boven
+Pinky : Stil 15-1 -> R count: 1 decision = Rechts
+Inky : Stil 15-1 -> R count: 1 decision = Rechts
+Clyde : Rechts 15-2 -> 
+Blinky : Boven 6-4 -> 
+Pinky : Rechts 15-2 -> 
+Inky : Rechts 15-2 -> 
+Clyde : Rechts 15-3 -> 
+Blinky : Stil 5-4 -> LB count: 2 decision = Boven
+Pinky : Rechts 15-3 -> 
+Inky : Rechts 15-3 -> 
+Clyde : Stil 15-4 -> RO count: 2 decision = Onder
+Blinky : Boven 4-4 -> 
+Pinky : Stil 15-4 -> RO count: 2 decision = Onder
+Inky : Stil 15-4 -> RO count: 2 decision = Onder
+Clyde : Onder 16-4 -> 
+Blinky : Stil 3-4 -> LRB count: 3 decision = Rechts
+Pinky : Onder 16-4 -> 
+Inky : Onder 16-4 -> 
+Clyde : Stil 17-4 -> LO count: 2 decision = Onder
+Blinky : Rechts 3-5 -> 
+Pinky : Stil 17-4 -> LO count: 2 decision = Onder
+Inky : Stil 17-4 -> LO count: 2 decision = Onder
+Clyde : Onder 18-4 -> 
+Blinky : Stil 3-6 -> RO count: 2 decision = Rechts
+Pinky : Onder 18-4 -> 
+Inky : Onder 18-4 -> 
+Clyde : Stil 19-4 -> LR count: 2 decision = Links
+Blinky : Rechts 3-7 -> 
+Pinky : Stil 19-4 -> LR count: 2 decision = Links
+Inky : Stil 19-4 -> LR count: 2 decision = Links
+Clyde : Links 19-3 -> 
+Blinky : Stil 3-8 -> RB count: 2 decision = Rechts
+Pinky : Links 19-3 -> 
+Inky : Links 19-3 -> 
+Clyde : Links 19-2 -> 
+Blinky : Rechts 3-9 -> 
+Pinky : Links 19-2 -> 
+Inky : Links 19-2 -> 
+Clyde : Links 19-1 -> 
+Blinky : Rechts 3-10 -> 
+Pinky : Links 19-1 -> 
+Inky : Links 19-1 -> 
+Clyde : Stil 19-1 -> B count: 1 decision = Boven
+Blinky : Stil 3-10 -> B count: 1 decision = Boven
+Pinky : Stil 19-1 -> B count: 1 decision = Boven
+Inky : Stil 19-1 -> B count: 1 decision = Boven
+Clyde : Boven 18-1 -> 
+Blinky : Boven 2-10 -> 
+Pinky : Boven 18-1 -> 
+Inky : Boven 18-1 -> 
+Clyde : Boven 17-1 -> 
+Blinky : Boven 1-10 -> 
+Pinky : Boven 17-1 -> 
+Inky : Boven 17-1 -> 
+Clyde : Stil 17-1 -> R count: 1 decision = Rechts
+Blinky : Stil 1-10 -> R count: 1 decision = Rechts
+Pinky : Stil 17-1 -> R count: 1 decision = Rechts
+Inky : Stil 17-1 -> R count: 1 decision = Rechts
+Clyde : Rechts 17-2 -> 
+Blinky : Rechts 1-11 -> 
+Pinky : Rechts 17-2 -> 
+Inky : Rechts 17-2 -> 
+Clyde : Rechts 17-3 -> 
+Blinky : Rechts 1-12 -> 
+Pinky : Rechts 17-3 -> 
+Inky : Rechts 17-3 -> 
+Clyde : Stil 17-4 -> BO count: 2 decision = Boven
+Blinky : Stil 1-13 -> RO count: 2 decision = Onder
+Pinky : Stil 17-4 -> BO count: 2 decision = Boven
+Inky : Stil 17-4 -> BO count: 2 decision = Boven
+Clyde : Boven 16-4 -> 
+Blinky : Onder 2-13 -> 
+Pinky : Boven 16-4 -> 
+Inky : Boven 16-4 -> 
+Clyde : Stil 15-4 -> LR count: 2 decision = Links
+Blinky : Stil 3-13 -> LR count: 2 decision = Links
+Pinky : Stil 15-4 -> LR count: 2 decision = Links
+Inky : Stil 15-4 -> LR count: 2 decision = Links
+Clyde : Links 15-3 -> 
+Blinky : Links 3-12 -> 
+Pinky : Links 15-3 -> 
+Inky : Links 15-3 -> 
+Clyde : Links 15-2 -> 
+Blinky : Stil 3-12 -> O count: 1 decision = Onder
+Pinky : Links 15-2 -> 
+Inky : Links 15-2 -> 
+Clyde : Links 15-1 -> 
+Blinky : Onder 4-12 -> 
+Pinky : Links 15-1 -> 
+Inky : Links 15-1 -> 
+Clyde : Stil 15-1 -> B count: 1 decision = Boven
+Blinky : Onder 5-12 -> 
+Pinky : Stil 15-1 -> B count: 1 decision = Boven
+Inky : Stil 15-1 -> B count: 1 decision = Boven
+Clyde : Boven 14-1 -> 
+Blinky : Stil 5-12 -> L count: 1 decision = Links
+Pinky : Boven 14-1 -> 
+Inky : Boven 14-1 -> 
+Clyde : Boven 13-1 -> 
+Blinky : Links 5-11 -> 
+Pinky : Boven 13-1 -> 
+Inky : Boven 13-1 -> 
+Clyde : Stil 13-1 -> R count: 1 decision = Rechts
+Blinky : Links 5-10 -> 
+Pinky : Stil 13-1 -> R count: 1 decision = Rechts
+Inky : Stil 13-1 -> R count: 1 decision = Rechts
+Clyde : Stil 13-2 -> RB count: 2 decision = Boven
+Blinky : Stil 5-10 -> O count: 1 decision = Onder
+Pinky : Stil 13-2 -> RB count: 2 decision = Boven
+Inky : Stil 13-2 -> RB count: 2 decision = Boven
+Clyde : Boven 12-2 -> 
+Blinky : Onder 6-10 -> 
+Pinky : Boven 12-2 -> 
+Inky : Boven 12-2 -> 
+Clyde : Boven 11-2 -> 
+Blinky : Stil 7-10 -> LR count: 2 decision = Links
+Pinky : Boven 11-2 -> 
+Inky : Boven 11-2 -> 
+Clyde : Stil 11-2 -> L count: 1 decision = Links
+Blinky : Stil 7-9 -> L count: 1 decision = Links
+Pinky : Stil 11-2 -> L count: 1 decision = Links
+Inky : Stil 11-2 -> L count: 1 decision = Links
+Clyde : Links 11-1 -> 
+Blinky : Links 7-8 -> 
+Pinky : Links 11-1 -> 
+Inky : Links 11-1 -> 
+Clyde : Stil 11-1 -> B count: 1 decision = Boven
+Blinky : Links 7-7 -> 
+Pinky : Stil 11-1 -> B count: 1 decision = Boven
+Inky : Stil 11-1 -> B count: 1 decision = Boven
+Clyde : Stil 10-1 -> LB count: 2 decision = Boven
+Blinky : Links 7-6 -> 
+Pinky : Stil 10-1 -> LB count: 2 decision = Boven
+Inky : Stil 10-1 -> LB count: 2 decision = Boven
+Clyde : Boven 9-1 -> 
+Blinky : Links 7-5 -> 
+Pinky : Boven 9-1 -> 
+Inky : Boven 9-1 -> 
+Clyde : Stil 9-1 -> R count: 1 decision = Rechts
+Blinky : Stil 7-4 -> LBO count: 3 decision = Onder
+Pinky : Stil 9-1 -> R count: 1 decision = Rechts
+Inky : Stil 9-1 -> R count: 1 decision = Rechts
+Clyde : Rechts 9-2 -> 
+Blinky : Onder 8-4 -> 
+Pinky : Rechts 9-2 -> 
+Inky : Rechts 9-2 -> 
+Clyde : Rechts 9-3 -> 
+Blinky : Stil 9-4 -> LO count: 2 decision = Onder
+Pinky : Rechts 9-3 -> 
+Inky : Rechts 9-3 -> 
+Clyde : Stil 9-4 -> BO count: 2 decision = Onder
+Blinky : Onder 10-4 -> 
+Pinky : Stil 9-4 -> BO count: 2 decision = Onder
+Inky : Stil 9-4 -> BO count: 2 decision = Onder
+Clyde : Onder 10-4 -> 
+Blinky : Onder 11-4 -> 
+Pinky : Onder 10-4 -> 
+Inky : Onder 10-4 -> 
+Clyde : Onder 11-4 -> 
+Blinky : Onder 12-4 -> 
+Pinky : Onder 11-4 -> 
+Inky : Onder 11-4 -> 
+Clyde : Onder 12-4 -> 
+Blinky : Stil 13-4 -> LR count: 2 decision = Rechts
+Pinky : Onder 12-4 -> 
+Inky : Onder 12-4 -> 
+Clyde : Stil 13-4 -> LR count: 2 decision = Links
+Blinky : Rechts 13-5 -> 
+Pinky : Stil 13-4 -> LR count: 2 decision = Links
+Inky : Stil 13-4 -> LR count: 2 decision = Links
+Clyde : Links 13-3 -> 
+Blinky : Rechts 13-6 -> 
+Pinky : Links 13-3 -> 
+Inky : Links 13-3 -> 
+Clyde : Stil 13-2 -> LB count: 2 decision = Boven
+Blinky : Rechts 13-7 -> 
+Pinky : Stil 13-2 -> LB count: 2 decision = Boven
+Inky : Stil 13-2 -> LB count: 2 decision = Boven
+Clyde : Boven 12-2 -> 
+Blinky : Rechts 13-8 -> 
+Pinky : Boven 12-2 -> 
+Inky : Boven 12-2 -> 
+Clyde : Boven 11-2 -> 
+Blinky : Stil 13-8 -> O count: 1 decision = Onder
+Pinky : Boven 11-2 -> 
+Inky : Boven 11-2 -> 
+Clyde : Stil 11-2 -> L count: 1 decision = Links
+Blinky : Onder 14-8 -> 
+Pinky : Stil 11-2 -> L count: 1 decision = Links
+Inky : Stil 11-2 -> L count: 1 decision = Links
+Clyde : Links 11-1 -> 
+Blinky : Stil 15-8 -> LR count: 2 decision = Rechts
+Pinky : Links 9-8 -> 
+Clyde : Stil 9-10 -> L count: 1 decision = Links
+Blinky : Rechts 7-9 -> 
+Pinky : Stil 9-8 -> R count: 1 decision = Rechts
+Inky : Links 8-9 -> 
+Blinky : Stil 7-10 -> RB count: 2 decision = Boven
+Inky : Stil 8-9 -> LRBO count: 4 decision = Links
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Boven 6-10 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Boven
+Blinky : Boven 5-10 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Inky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Clyde : Stil 7-9 -> LR count: 2 decision = Links
+Blinky : Stil 5-10 -> R count: 1 decision = Rechts
+Pinky : Stil 7-9 -> LR count: 2 decision = Links
+Inky : Stil 7-9 -> LR count: 2 decision = Links
+Clyde : Links 7-8 -> 
+Blinky : Rechts 5-11 -> 
+Pinky : Links 7-8 -> 
+Inky : Links 7-8 -> 
+Clyde : Links 7-7 -> 
+Blinky : Rechts 5-12 -> 
+Pinky : Links 7-7 -> 
+Inky : Links 7-7 -> 
+Clyde : Links 7-6 -> 
+Blinky : Stil 5-12 -> B count: 1 decision = Boven
+Pinky : Links 7-6 -> 
+Inky : Links 7-6 -> 
+Clyde : Links 7-5 -> 
+Blinky : Boven 4-12 -> 
+Pinky : Links 7-5 -> 
+Inky : Links 7-5 -> 
+Clyde : Stil 7-4 -> LBO count: 3 decision = Links
+Blinky : Boven 3-12 -> 
+Pinky : Stil 7-4 -> LBO count: 3 decision = Links
+Inky : Stil 7-4 -> LBO count: 3 decision = Links
+Clyde : Links 7-3 -> 
+Blinky : Stil 3-12 -> R count: 1 decision = Rechts
+Pinky : Links 7-3 -> 
+Inky : Links 7-3 -> 
+Clyde : Links 7-2 -> 
+Blinky : Stil 3-13 -> RB count: 2 decision = Boven
+Pinky : Links 7-2 -> 
+Inky : Links 7-2 -> 
+Clyde : Links 7-1 -> 
+Blinky : Boven 2-13 -> 
+Pinky : Links 7-1 -> 
+Inky : Links 7-1 -> 
+Blinky : Stil 1-13 -> LR count: 2 decision = Links
+Clyde : Links 7-18 -> 
+Blinky : Links 1-12 -> 
+Pinky : Links 7-18 -> 
+Inky : Links 7-18 -> 
+Clyde : Links 7-17 -> 
+Blinky : Links 1-11 -> 
+Pinky : Links 7-17 -> 
+Inky : Links 7-17 -> 
+Clyde : Links 7-16 -> 
+Blinky : Links 1-10 -> 
+Pinky : Links 7-16 -> 
+Inky : Links 7-16 -> 
+Clyde : Stil 7-16 -> R count: 1 decision = Rechts
+Blinky : Stil 1-10 -> O count: 1 decision = Onder
+Pinky : Stil 7-16 -> R count: 1 decision = Rechts
+Inky : Stil 7-16 -> R count: 1 decision = Rechts
+Clyde : Rechts 7-17 -> 
+Blinky : Onder 2-10 -> 
+Pinky : Rechts 7-17 -> 
+Inky : Rechts 7-17 -> 
+Blinky : Onder 3-10 -> 
+Clyde : Rechts 7-0 -> 
+Blinky : Stil 3-10 -> L count: 1 decision = Links
+Pinky : Rechts 7-0 -> 
+Inky : Rechts 7-0 -> 
+Clyde : Rechts 7-1 -> 
+Blinky : Links 3-9 -> 
+Pinky : Rechts 7-1 -> 
+Inky : Rechts 7-1 -> 
+Clyde : Rechts 7-2 -> 
+Blinky : Stil 3-8 -> LB count: 2 decision = Links
+Pinky : Rechts 7-2 -> 
+Inky : Rechts 7-2 -> 
+Clyde : Rechts 7-3 -> 
+Blinky : Links 3-7 -> 
+Pinky : Rechts 7-3 -> 
+Inky : Rechts 7-3 -> 
+Clyde : Stil 7-4 -> RBO count: 3 decision = Boven
+Blinky : Stil 3-6 -> LO count: 2 decision = Links
+Pinky : Stil 7-4 -> RBO count: 3 decision = Boven
+Inky : Stil 7-4 -> RBO count: 3 decision = Boven
+Clyde : Boven 6-4 -> 
+Blinky : Links 3-5 -> 
+Pinky : Boven 6-4 -> 
+Inky : Boven 6-4 -> 
+Clyde : Stil 5-4 -> LB count: 2 decision = Boven
+Blinky : Stil 3-4 -> LBO count: 3 decision = Boven
+Pinky : Stil 5-4 -> LB count: 2 decision = Boven
+Inky : Stil 5-4 -> LB count: 2 decision = Boven
+Clyde : Boven 4-4 -> 
+Blinky : Boven 2-4 -> 
+Pinky : Boven 4-4 -> 
+Inky : Boven 4-4 -> 
+Clyde : Stil 3-4 -> LRB count: 3 decision = Boven
+Blinky : Stil 1-4 -> LR count: 2 decision = Rechts
+Pinky : Stil 3-4 -> LRB count: 3 decision = Boven
+Inky : Stil 3-4 -> LRB count: 3 decision = Boven
+Clyde : Boven 2-4 -> 
+Blinky : Rechts 1-5 -> 
+Pinky : Boven 2-4 -> 
+Inky : Boven 2-4 -> 
+Clyde : Stil 1-4 -> LR count: 2 decision = Rechts
+Blinky : Rechts 1-6 -> 
+Pinky : Stil 1-4 -> LR count: 2 decision = Rechts
+Inky : Stil 1-4 -> LR count: 2 decision = Rechts
+Clyde : Rechts 1-5 -> 
+Blinky : Rechts 1-7 -> 
+Pinky : Rechts 1-5 -> 
+Inky : Rechts 1-5 -> 
+Clyde : Rechts 1-6 -> 
+Blinky : Stil 1-8 -> BO count: 2 decision = Onder
+Pinky : Rechts 1-6 -> 
+Inky : Rechts 1-6 -> 
+Clyde : Rechts 1-7 -> 
+Blinky : Onder 2-8 -> 
+Pinky : Rechts 1-7 -> 
+Inky : Rechts 1-7 -> 
+Clyde : Stil 1-8 -> BO count: 2 decision = Onder
+Blinky : Stil 3-8 -> LR count: 2 decision = Rechts
+Pinky : Stil 1-8 -> BO count: 2 decision = Onder
+Inky : Stil 1-8 -> BO count: 2 decision = Onder
+Clyde : Onder 2-8 -> 
+Blinky : Rechts 3-9 -> 
+Pinky : Onder 2-8 -> 
+Inky : Onder 2-8 -> 
+Clyde : Stil 3-8 -> LR count: 2 decision = Rechts
+Blinky : Rechts 3-10 -> 
+Pinky : Stil 3-8 -> LR count: 2 decision = Rechts
+Inky : Stil 3-8 -> LR count: 2 decision = Rechts
+Clyde : Rechts 3-9 -> 
+Blinky : Stil 3-10 -> B count: 1 decision = Boven
+Pinky : Rechts 3-9 -> 
+Inky : Rechts 3-9 -> 
+Clyde : Rechts 3-10 -> 
+Blinky : Boven 2-10 -> 
+Pinky : Rechts 3-10 -> 
+Inky : Rechts 3-10 -> 
+Clyde : Stil 3-10 -> B count: 1 decision = Boven
+Blinky : Boven 1-10 -> 
+Pinky : Stil 3-10 -> B count: 1 decision = Boven
+Inky : Stil 3-10 -> B count: 1 decision = Boven
+Clyde : Boven 2-10 -> 
+Blinky : Stil 1-10 -> R count: 1 decision = Rechts
+Pinky : Boven 2-10 -> 
+Inky : Boven 2-10 -> 
+Clyde : Boven 1-10 -> 
+Blinky : Rechts 1-11 -> 
+Pinky : Boven 1-10 -> 
+Inky : Boven 1-10 -> 
+Clyde : Stil 1-10 -> R count: 1 decision = Rechts
+Blinky : Rechts 1-12 -> 
+Pinky : Stil 1-10 -> R count: 1 decision = Rechts
+Inky : Stil 1-10 -> R count: 1 decision = Rechts
+Clyde : Rechts 1-11 -> 
+Blinky : Stil 1-13 -> RO count: 2 decision = Onder
+Pinky : Rechts 1-11 -> 
+Inky : Rechts 1-11 -> 
+Clyde : Rechts 1-12 -> 
+Blinky : Onder 2-13 -> 
+Pinky : Rechts 1-12 -> 
+Inky : Rechts 1-12 -> 
+Clyde : Stil 1-13 -> RO count: 2 decision = Rechts
+Blinky : Stil 3-13 -> LR count: 2 decision = Links
+Pinky : Stil 1-13 -> RO count: 2 decision = Rechts
+Inky : Stil 1-13 -> RO count: 2 decision = Rechts
+Clyde : Rechts 1-14 -> 
+Blinky : Links 3-12 -> 
+Pinky : Rechts 1-14 -> 
+Inky : Rechts 1-14 -> 
+Clyde : Rechts 1-15 -> 
+Blinky : Stil 3-12 -> O count: 1 decision = Onder
+Pinky : Rechts 1-15 -> 
+Inky : Rechts 1-15 -> 
+Clyde : Rechts 1-16 -> 
+Blinky : Onder 4-12 -> 
+Pinky : Rechts 1-16 -> 
+Inky : Rechts 1-16 -> 
+Clyde : Rechts 1-17 -> 
+Blinky : Onder 5-12 -> 
+Pinky : Rechts 1-17 -> 
+Inky : Rechts 1-17 -> 
+Clyde : Stil 1-17 -> O count: 1 decision = Onder
+Blinky : Stil 5-12 -> L count: 1 decision = Links
+Pinky : Stil 1-17 -> O count: 1 decision = Onder
+Inky : Stil 1-17 -> O count: 1 decision = Onder
+Clyde : Onder 2-17 -> 
+Blinky : Links 5-11 -> 
+Pinky : Onder 2-17 -> 
+Inky : Onder 2-17 -> 
+Clyde : Stil 3-17 -> LO count: 2 decision = Onder
+Blinky : Links 5-10 -> 
+Pinky : Stil 3-17 -> LO count: 2 decision = Onder
+Inky : Stil 3-17 -> LO count: 2 decision = Onder
+Clyde : Onder 4-17 -> 
+Blinky : Stil 5-10 -> O count: 1 decision = Onder
+Pinky : Onder 4-17 -> 
+Inky : Onder 4-17 -> 
+Clyde : Onder 5-17 -> 
+Blinky : Onder 6-10 -> 
+Pinky : Onder 5-17 -> 
+Inky : Onder 5-17 -> 
+Clyde : Stil 5-17 -> L count: 1 decision = Links
+Blinky : Stil 7-10 -> LR count: 2 decision = Rechts
+Pinky : Stil 5-17 -> L count: 1 decision = Links
+Inky : Stil 5-17 -> L count: 1 decision = Links
+Clyde : Links 5-16 -> 
+Blinky : Rechts 7-11 -> 
+Pinky : Links 5-16 -> 
+Inky : Links 5-16 -> 
+Clyde : Links 5-15 -> 
+Blinky : Rechts 7-12 -> 
+Pinky : Links 5-15 -> 
+Inky : Links 5-15 -> 
+Clyde : Stil 5-14 -> BO count: 2 decision = Boven
+Blinky : Stil 7-12 -> O count: 1 decision = Onder
+Pinky : Stil 5-14 -> BO count: 2 decision = Boven
+Inky : Stil 5-14 -> BO count: 2 decision = Boven
+Clyde : Boven 4-14 -> 
+Blinky : Onder 8-12 -> 
+Pinky : Boven 4-14 -> 
+Inky : Boven 4-14 -> 
+Clyde : Stil 3-14 -> LR count: 2 decision = Links
+Blinky : Onder 9-12 -> 
+Pinky : Stil 3-14 -> LR count: 2 decision = Links
+Inky : Stil 3-14 -> LR count: 2 decision = Links
+Clyde : Stil 3-13 -> LB count: 2 decision = Boven
+Blinky : Onder 10-12 -> 
+Pinky : Stil 3-13 -> LB count: 2 decision = Boven
+Inky : Stil 3-13 -> LB count: 2 decision = Boven
+Clyde : Boven 2-13 -> 
+Blinky : Onder 11-12 -> 
+Pinky : Boven 2-13 -> 
+Inky : Boven 2-13 -> 
+Clyde : Stil 1-13 -> LR count: 2 decision = Rechts
+Blinky : Stil 11-12 -> L count: 1 decision = Links
+Pinky : Stil 1-13 -> LR count: 2 decision = Rechts
+Inky : Stil 1-13 -> LR count: 2 decision = Rechts
+Clyde : Rechts 1-14 -> 
+Blinky : Links 11-11 -> 
+Pinky : Rechts 1-14 -> 
+Inky : Rechts 1-14 -> 
+Clyde : Rechts 1-15 -> 
+Blinky : Stil 11-10 -> LO count: 2 decision = Links
+Pinky : Rechts 1-15 -> 
+Inky : Rechts 1-15 -> 
+Clyde : Rechts 1-16 -> 
+Blinky : Links 11-9 -> 
+Pinky : Rechts 1-16 -> 
+Inky : Rechts 1-16 -> 
+Clyde : Rechts 1-17 -> 
+Blinky : Links 11-8 -> 
+Pinky : Rechts 1-17 -> 
+Inky : Rechts 1-17 -> 
+Clyde : Stil 1-17 -> O count: 1 decision = Onder
+Blinky : Links 11-7 -> 
+Pinky : Stil 1-17 -> O count: 1 decision = Onder
+Inky : Stil 1-17 -> O count: 1 decision = Onder
+Clyde : Onder 2-17 -> 
+Blinky : Links 11-6 -> 
+Pinky : Onder 2-17 -> 
+Inky : Onder 2-17 -> 
+Clyde : Stil 3-17 -> LO count: 2 decision = Links
+Blinky : Stil 11-6 -> B count: 1 decision = Boven
+Pinky : Stil 3-17 -> LO count: 2 decision = Links
+Inky : Stil 3-17 -> LO count: 2 decision = Links
+Clyde : Links 3-16 -> 
+Blinky : Boven 10-6 -> 
+Pinky : Links 3-16 -> 
+Inky : Links 3-16 -> 
+Clyde : Links 3-15 -> 
+Blinky : Boven 9-6 -> 
+Pinky : Links 3-15 -> 
+Inky : Links 3-15 -> 
+Clyde : Stil 3-14 -> LO count: 2 decision = Links
+Blinky : Stil 9-6 -> O count: 1 decision = Onder
+Pinky : Stil 3-14 -> LO count: 2 decision = Links
+Inky : Stil 3-14 -> LO count: 2 decision = Links
+Clyde : Stil 3-13 -> LB count: 2 decision = Boven
+Blinky : Onder 10-6 -> 
+Pinky : Stil 3-13 -> LB count: 2 decision = Boven
+Inky : Stil 3-13 -> LB count: 2 decision = Boven
+Clyde : Boven 2-13 -> 
+Blinky : Onder 11-6 -> 
+Pinky : Boven 2-13 -> 
+Inky : Boven 2-13 -> 
+Clyde : Stil 1-13 -> LR count: 2 decision = Rechts
+Blinky : Stil 11-6 -> R count: 1 decision = Rechts
+Pinky : Stil 1-13 -> LR count: 2 decision = Rechts
+Inky : Stil 1-13 -> LR count: 2 decision = Rechts
+Clyde : Rechts 1-14 -> 
+Blinky : Rechts 11-7 -> 
+Pinky : Rechts 1-14 -> 
+Inky : Rechts 1-14 -> 
+Clyde : Rechts 1-15 -> 
+Blinky : Rechts 11-8 -> 
+Pinky : Rechts 1-15 -> 
+Inky : Rechts 1-15 -> 
+Clyde : Rechts 1-16 -> 
+Blinky : Rechts 11-9 -> 
+Pinky : Rechts 1-16 -> 
+Inky : Rechts 1-16 -> 
+Clyde : Rechts 1-17 -> 
+Blinky : Stil 11-10 -> RO count: 2 decision = Rechts
+Pinky : Rechts 1-17 -> 
+Inky : Rechts 1-17 -> 
+Clyde : Stil 1-17 -> O count: 1 decision = Onder
+Blinky : Rechts 11-11 -> 
+Pinky : Stil 1-17 -> O count: 1 decision = Onder
+Inky : Stil 1-17 -> O count: 1 decision = Onder
+Clyde : Onder 2-17 -> 
+Blinky : Rechts 11-12 -> 
+Pinky : Onder 2-17 -> 
+Inky : Onder 2-17 -> 
+Clyde : Stil 3-17 -> LO count: 2 decision = Links
+Blinky : Stil 11-12 -> B count: 1 decision = Boven
+Pinky : Stil 3-17 -> LO count: 2 decision = Links
+Inky : Stil 3-17 -> LO count: 2 decision = Links
+Clyde : Links 3-16 -> 
+Blinky : Boven 10-12 -> 
+Pinky : Links 3-16 -> 
+Inky : Links 3-16 -> 
+Clyde : Links 3-15 -> 
+Blinky : Boven 9-12 -> 
+Pinky : Links 3-15 -> 
+Inky : Links 3-15 -> 
+Clyde : Stil 3-14 -> LO count: 2 decision = Onder
+Blinky : Boven 8-12 -> 
+Pinky : Stil 3-14 -> LO count: 2 decision = Onder
+Inky : Stil 3-14 -> LO count: 2 decision = Onder
+Clyde : Onder 4-14 -> 
+Blinky : Boven 7-12 -> 
+Pinky : Onder 4-14 -> 
+Inky : Onder 4-14 -> 
+Clyde : Stil 5-14 -> RO count: 2 decision = Rechts
+Blinky : Stil 7-12 -> L count: 1 decision = Links
+Pinky : Stil 5-14 -> RO count: 2 decision = Rechts
+Inky : Stil 5-14 -> RO count: 2 decision = Rechts
+Clyde : Rechts 5-15 -> 
+Blinky : Links 7-11 -> 
+Pinky : Rechts 5-15 -> 
+Inky : Rechts 5-15 -> 
+Clyde : Rechts 5-16 -> 
+Blinky : Stil 7-10 -> LB count: 2 decision = Boven
+Pinky : Rechts 5-16 -> 
+Inky : Rechts 5-16 -> 
+Clyde : Rechts 5-17 -> 
+Blinky : Boven 6-10 -> 
+Pinky : Rechts 5-17 -> 
+Inky : Rechts 5-17 -> 
+Clyde : Stil 5-17 -> B count: 1 decision = Boven
+Blinky : Boven 5-10 -> 
+Pinky : Stil 5-17 -> B count: 1 decision = Boven
+Inky : Stil 5-17 -> B count: 1 decision = Boven
+Clyde : Boven 4-17 -> 
+Blinky : Stil 5-10 -> R count: 1 decision = Rechts
+Pinky : Boven 4-17 -> 
+Inky : Boven 4-17 -> 
+Clyde : Stil 3-17 -> LB count: 2 decision = Boven
+Blinky : Rechts 5-11 -> 
+Pinky : Stil 3-17 -> LB count: 2 decision = Boven
+Inky : Stil 3-17 -> LB count: 2 decision = Boven
+Clyde : Boven 2-17 -> 
+Blinky : Rechts 5-12 -> 
+Pinky : Boven 2-17 -> 
+Inky : Boven 2-17 -> 
+Clyde : Boven 1-17 -> 
+Blinky : Stil 5-12 -> B count: 1 decision = Boven
+Pinky : Boven 1-17 -> 
+Inky : Boven 1-17 -> 
+Clyde : Stil 1-17 -> L count: 1 decision = Links
+Blinky : Boven 4-12 -> 
+Pinky : Stil 1-17 -> L count: 1 decision = Links
+Inky : Stil 1-17 -> L count: 1 decision = Links
+Clyde : Links 1-16 -> 
+Blinky : Boven 3-12 -> 
+Pinky : Links 1-16 -> 
+Inky : Links 1-16 -> 
+Clyde : Links 1-15 -> 
+Blinky : Stil 3-12 -> R count: 1 decision = Rechts
+Pinky : Links 1-15 -> 
+Inky : Links 1-15 -> 
+Clyde : Links 1-14 -> 
+Blinky : Stil 3-13 -> RB count: 2 decision = Rechts
+Pinky : Links 1-14 -> 
+Inky : Links 1-14 -> 
+Clyde : Stil 1-13 -> LO count: 2 decision = Onder
+Blinky : Stil 3-14 -> RO count: 2 decision = Rechts
+Pinky : Stil 1-13 -> LO count: 2 decision = Onder
+Inky : Stil 1-13 -> LO count: 2 decision = Onder
+Clyde : Onder 2-13 -> 
+Blinky : Rechts 3-15 -> 
+Pinky : Onder 2-13 -> 
+Inky : Onder 2-13 -> 
+Clyde : Stil 3-13 -> LR count: 2 decision = Rechts
+Blinky : Rechts 3-16 -> 
+Pinky : Stil 3-13 -> LR count: 2 decision = Rechts
+Inky : Stil 3-13 -> LR count: 2 decision = Rechts
+Clyde : Stil 3-14 -> RO count: 2 decision = Onder
+Blinky : Stil 3-17 -> BO count: 2 decision = Onder
+Pinky : Stil 3-14 -> RO count: 2 decision = Onder
+Inky : Stil 3-14 -> RO count: 2 decision = Onder
+Clyde : Onder 4-14 -> 
+Blinky : Onder 4-17 -> 
+Pinky : Onder 4-14 -> 
+Inky : Onder 4-14 -> 
+Clyde : Stil 5-14 -> RO count: 2 decision = Rechts
+Blinky : Onder 5-17 -> 
+Pinky : Stil 5-14 -> RO count: 2 decision = Rechts
+Inky : Stil 5-14 -> RO count: 2 decision = Rechts
+Clyde : Rechts 5-15 -> 
+Blinky : Stil 5-17 -> L count: 1 decision = Links
+Pinky : Rechts 5-15 -> 
+Inky : Rechts 5-15 -> 
+Clyde : Rechts 5-16 -> 
+Blinky : Links 5-16 -> 
+Pinky : Rechts 5-16 -> 
+Inky : Rechts 5-16 -> 
+Clyde : Rechts 5-17 -> 
+Blinky : Links 5-15 -> 
+Pinky : Rechts 5-17 -> 
+Inky : Rechts 5-17 -> 
+Clyde : Stil 5-17 -> B count: 1 decision = Boven
+Blinky : Stil 5-14 -> BO count: 2 decision = Onder
+Pinky : Stil 5-17 -> B count: 1 decision = Boven
+Inky : Stil 5-17 -> B count: 1 decision = Boven
+Clyde : Boven 4-17 -> 
+Blinky : Onder 6-14 -> 
+Pinky : Boven 4-17 -> 
+Inky : Boven 4-17 -> 
+Clyde : Stil 3-17 -> LB count: 2 decision = Boven
+Blinky : Onder 7-14 -> 
+Pinky : Stil 3-17 -> LB count: 2 decision = Boven
+Inky : Stil 3-17 -> LB count: 2 decision = Boven
+Clyde : Boven 2-17 -> 
+Blinky : Onder 8-14 -> 
+Pinky : Boven 2-17 -> 
+Inky : Boven 2-17 -> 
+Clyde : Boven 1-17 -> 
+Blinky : Stil 9-14 -> RO count: 2 decision = Onder
+Pinky : Boven 1-17 -> 
+Inky : Boven 1-17 -> 
+Clyde : Stil 1-17 -> L count: 1 decision = Links
+Blinky : Onder 10-14 -> 
+Pinky : Stil 1-17 -> L count: 1 decision = Links
+Inky : Stil 1-17 -> L count: 1 decision = Links
+Clyde : Links 1-16 -> 
+Blinky : Onder 11-14 -> 
+Pinky : Links 1-16 -> 
+Inky : Links 1-16 -> 
+Clyde : Links 1-15 -> 
+Blinky : Onder 12-14 -> 
+Pinky : Links 1-15 -> 
+Inky : Links 1-15 -> 
+Clyde : Links 1-14 -> 
+Blinky : Stil 13-14 -> LRO count: 3 decision = Rechts
+Pinky : Links 1-14 -> 
+Inky : Links 1-14 -> 
+Clyde : Stil 1-13 -> LO count: 2 decision = Onder
+Blinky : Rechts 13-15 -> 
+Pinky : Stil 1-13 -> LO count: 2 decision = Onder
+Inky : Stil 1-13 -> LO count: 2 decision = Onder
+Clyde : Onder 2-13 -> 
+Blinky : Stil 13-16 -> RB count: 2 decision = Rechts
+Pinky : Onder 2-13 -> 
+Inky : Onder 2-13 -> 
+Clyde : Stil 3-13 -> LR count: 2 decision = Links
+Blinky : Rechts 13-17 -> 
+Pinky : Stil 3-13 -> LR count: 2 decision = Links
+Inky : Stil 3-13 -> LR count: 2 decision = Links
+Clyde : Links 3-12 -> 
+Blinky : Stil 13-17 -> O count: 1 decision = Onder
+Pinky : Links 3-12 -> 
+Inky : Links 3-12 -> 
+Clyde : Stil 3-12 -> O count: 1 decision = Onder
+Blinky : Onder 14-17 -> 
+Pinky : Stil 3-12 -> O count: 1 decision = Onder
+Inky : Stil 3-12 -> O count: 1 decision = Onder
+Clyde : Onder 4-12 -> 
+Blinky : Onder 15-17 -> 
+Pinky : Onder 4-12 -> 
+Inky : Onder 4-12 -> 
+Clyde : Onder 5-12 -> 
+Blinky : Stil 15-17 -> L count: 1 decision = Links
+Pinky : Onder 5-12 -> 
+Inky : Onder 5-12 -> 
+Clyde : Stil 5-12 -> L count: 1 decision = Links
+Blinky : Links 15-16 -> 
+Pinky : Stil 5-12 -> L count: 1 decision = Links
+Inky : Stil 5-12 -> L count: 1 decision = Links
+Clyde : Links 5-11 -> 
+Blinky : Stil 15-16 -> O count: 1 decision = Onder
+Pinky : Links 5-11 -> 
+Inky : Links 5-11 -> 
+Clyde : Links 5-10 -> 
+Blinky : Onder 16-16 -> 
+Pinky : Links 5-10 -> 
+Inky : Links 5-10 -> 
+Clyde : Stil 5-10 -> O count: 1 decision = Onder
+Blinky : Stil 17-16 -> LR count: 2 decision = Rechts
+Pinky : Stil 5-10 -> O count: 1 decision = Onder
+Inky : Stil 5-10 -> O count: 1 decision = Onder
+Clyde : Onder 6-10 -> 
+Blinky : Rechts 17-17 -> 
+Pinky : Onder 6-10 -> 
+Inky : Onder 6-10 -> 
+Clyde : Stil 7-10 -> LR count: 2 decision = Links
+Blinky : Stil 17-17 -> O count: 1 decision = Onder
+Pinky : Stil 7-10 -> LR count: 2 decision = Links
+Inky : Stil 7-10 -> LR count: 2 decision = Links
+Clyde : Stil 7-9 -> L count: 1 decision = Links
+Blinky : Onder 18-17 -> 
+Pinky : Stil 7-9 -> L count: 1 decision = Links
+Inky : Stil 7-9 -> L count: 1 decision = Links
+Clyde : Links 7-8 -> 
+Blinky : Onder 19-17 -> 
+Pinky : Links 7-8 -> 
+Inky : Links 7-8 -> 
+Clyde : Links 7-7 -> 
+Blinky : Stil 19-17 -> L count: 1 decision = Links
+Pinky : Links 7-7 -> 
+Inky : Links 7-7 -> 
+Clyde : Links 7-6 -> 
+Blinky : Links 19-16 -> 
+Pinky : Links 7-6 -> 
+Inky : Links 7-6 -> 
+Clyde : Links 7-5 -> 
+Blinky : Links 19-15 -> 
+Pinky : Links 7-5 -> 
+Inky : Links 7-5 -> 
+Clyde : Stil 7-4 -> LBO count: 3 decision = Boven
+Blinky : Stil 19-14 -> LB count: 2 decision = Boven
+Pinky : Stil 7-4 -> LBO count: 3 decision = Boven
+Inky : Stil 7-4 -> LBO count: 3 decision = Boven
+Clyde : Boven 6-4 -> 
+Blinky : Boven 18-14 -> 
+Pinky : Boven 6-4 -> 
+Inky : Boven 6-4 -> 
+Clyde : Stil 5-4 -> LB count: 2 decision = Boven
+Blinky : Stil 17-14 -> RB count: 2 decision = Boven
+Pinky : Stil 5-4 -> LB count: 2 decision = Boven
+Inky : Stil 5-4 -> LB count: 2 decision = Boven
+Clyde : Boven 4-4 -> 
+Blinky : Boven 16-14 -> 
+Pinky : Boven 4-4 -> 
+Inky : Boven 4-4 -> 
+Clyde : Stil 3-4 -> LRB count: 3 decision = Links
+Blinky : Stil 15-14 -> LB count: 2 decision = Links
+Pinky : Stil 3-4 -> LRB count: 3 decision = Links
+Inky : Stil 3-4 -> LRB count: 3 decision = Links
+Clyde : Links 3-3 -> 
+Blinky : Links 15-13 -> 
+Pinky : Links 3-3 -> 
+Inky : Links 3-3 -> 
+Clyde : Links 3-2 -> 
+Blinky : Stil 15-12 -> LO count: 2 decision = Links
+Pinky : Links 3-2 -> 
+Inky : Links 3-2 -> 
+Clyde : Stil 3-1 -> BO count: 2 decision = Boven
+Blinky : Links 15-11 -> 
+Pinky : Stil 3-1 -> BO count: 2 decision = Boven
+Inky : Stil 3-1 -> BO count: 2 decision = Boven
+Clyde : Boven 2-1 -> 
+Blinky : Stil 15-10 -> LB count: 2 decision = Links
+Pinky : Boven 9-8 -> 
+Clyde : Boven 9-10 -> 
+Blinky : Links 7-9 -> 
+Pinky : Stil 9-8 -> R count: 1 decision = Rechts
+Inky : Boven 8-9 -> 
+Clyde : Stil 9-10 -> L count: 1 decision = Links
+Blinky : Links 7-8 -> 
+Inky : Stil 7-9 -> LR count: 2 decision = Rechts
+Blinky : Links 7-7 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Inky : Stil 7-10 -> RB count: 2 decision = Boven
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Links 7-6 -> 
+Inky : Boven 6-10 -> 
+Blinky : Links 7-5 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Boven 5-10 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Stil 7-4 -> LBO count: 3 decision = Boven
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Links
+Inky : Stil 5-10 -> R count: 1 decision = Rechts
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Links
+Blinky : Boven 6-4 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Inky : Rechts 5-11 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Stil 5-4 -> LB count: 2 decision = Links
+Inky : Rechts 5-12 -> 
+Blinky : Links 5-3 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Stil 5-12 -> B count: 1 decision = Boven
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Links 5-2 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Boven 4-12 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Links 5-1 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Boven 3-12 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Stil 5-1 -> B count: 1 decision = Boven
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Inky : Stil 3-12 -> R count: 1 decision = Rechts
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Boven
+Blinky : Boven 4-1 -> 
+Pinky : Stil 7-9 -> LR count: 2 decision = Links
+Inky : Stil 3-13 -> RB count: 2 decision = Rechts
+Clyde : Stil 7-9 -> LR count: 2 decision = Links
+Blinky : Stil 3-1 -> RB count: 2 decision = Boven
+Pinky : Links 7-8 -> 
+Inky : Stil 3-14 -> RO count: 2 decision = Rechts
+Clyde : Links 7-8 -> 
+Blinky : Boven 2-1 -> 
+Pinky : Links 7-7 -> 
+Inky : Rechts 3-15 -> 
+Clyde : Links 7-7 -> 
+Blinky : Boven 1-1 -> 
+Pinky : Links 7-6 -> 
+Inky : Rechts 3-16 -> 
+Clyde : Links 7-6 -> 
+Blinky : Stil 1-1 -> R count: 1 decision = Rechts
+Pinky : Links 7-5 -> 
+Inky : Stil 3-17 -> BO count: 2 decision = Boven
+Clyde : Links 7-5 -> 
+Blinky : Rechts 1-2 -> 
+Pinky : Stil 7-4 -> LBO count: 3 decision = Boven
+Inky : Boven 2-17 -> 
+Clyde : Stil 7-4 -> LBO count: 3 decision = Boven
+Blinky : Rechts 1-3 -> 
+Pinky : Boven 6-4 -> 
+Inky : Boven 1-17 -> 
+Clyde : Boven 6-4 -> 
+Blinky : Stil 1-4 -> RO count: 2 decision = Rechts
+Pinky : Stil 5-4 -> LB count: 2 decision = Links
+Inky : Stil 1-17 -> L count: 1 decision = Links
+Clyde : Stil 5-4 -> LB count: 2 decision = Links
+Blinky : Rechts 1-5 -> 
+Pinky : Links 5-3 -> 
+Inky : Links 1-16 -> 
+Clyde : Links 5-3 -> 
+Blinky : Rechts 1-6 -> 
+Pinky : Links 5-2 -> 
+Inky : Links 1-15 -> 
+Clyde : Links 5-2 -> 
+Blinky : Rechts 1-7 -> 
+Pinky : Links 5-1 -> 
+Inky : Links 1-14 -> 
+Clyde : Links 5-1 -> 
+Blinky : Stil 1-8 -> BO count: 2 decision = Boven
+Pinky : Stil 5-1 -> B count: 1 decision = Boven
+Inky : Stil 1-13 -> LO count: 2 decision = Links
+Clyde : Stil 5-1 -> B count: 1 decision = Boven
+Pinky : Boven 4-1 -> 
+Inky : Links 1-12 -> 
+Clyde : Boven 4-1 -> 
+Blinky : Boven 20-8 -> 
+Pinky : Stil 3-1 -> RB count: 2 decision = Rechts
+Inky : Links 1-11 -> 
+Clyde : Stil 3-1 -> RB count: 2 decision = Rechts
+Blinky : Stil 19-8 -> RB count: 2 decision = Boven
+Pinky : Rechts 3-2 -> 
+Inky : Links 1-10 -> 
+Clyde : Rechts 3-2 -> 
+Blinky : Boven 18-8 -> 
+Pinky : Rechts 3-3 -> 
+Inky : Stil 1-10 -> O count: 1 decision = Onder
+Clyde : Rechts 3-3 -> 
+Blinky : Boven 17-8 -> 
+Pinky : Stil 3-4 -> RBO count: 3 decision = Boven
+Inky : Onder 2-10 -> 
+Clyde : Stil 3-4 -> RBO count: 3 decision = Boven
+Blinky : Stil 17-8 -> L count: 1 decision = Links
+Pinky : Boven 2-4 -> 
+Inky : Onder 3-10 -> 
+Clyde : Boven 2-4 -> 
+Blinky : Links 17-7 -> 
+Pinky : Stil 1-4 -> LR count: 2 decision = Rechts
+Inky : Stil 3-10 -> L count: 1 decision = Links
+Clyde : Stil 1-4 -> LR count: 2 decision = Rechts
+Blinky : Links 17-6 -> 
+Pinky : Rechts 1-5 -> 
+Inky : Links 3-9 -> 
+Clyde : Rechts 1-5 -> 
+Blinky : Stil 17-6 -> B count: 1 decision = Boven
+Pinky : Rechts 1-6 -> 
+Inky : Stil 3-8 -> LB count: 2 decision = Links
+Clyde : Rechts 1-6 -> 
+Blinky : Boven 16-6 -> 
+Pinky : Rechts 1-7 -> 
+Inky : Links 3-7 -> 
+Clyde : Rechts 1-7 -> 
+Blinky : Stil 15-6 -> LR count: 2 decision = Links
+Pinky : Stil 1-8 -> BO count: 2 decision = Onder
+Inky : Stil 3-6 -> LO count: 2 decision = Links
+Clyde : Stil 1-8 -> BO count: 2 decision = Onder
+Blinky : Links 15-5 -> 
+Pinky : Onder 2-8 -> 
+Inky : Links 3-5 -> 
+Clyde : Onder 2-8 -> 
+Blinky : Stil 15-4 -> LO count: 2 decision = Onder
+Pinky : Stil 3-8 -> LR count: 2 decision = Rechts
+Inky : Stil 3-4 -> LBO count: 3 decision = Boven
+Clyde : Stil 3-8 -> LR count: 2 decision = Rechts
+Blinky : Onder 16-4 -> 
+Pinky : Rechts 3-9 -> 
+Inky : Boven 2-4 -> 
+Clyde : Rechts 3-9 -> 
+Blinky : Stil 17-4 -> LO count: 2 decision = Links
+Pinky : Rechts 3-10 -> 
+Inky : Stil 1-4 -> LR count: 2 decision = Rechts
+Clyde : Rechts 3-10 -> 
+Blinky : Links 17-3 -> 
+Pinky : Stil 3-10 -> B count: 1 decision = Boven
+Inky : Rechts 1-5 -> 
+Clyde : Stil 3-10 -> B count: 1 decision = Boven
+Blinky : Links 17-2 -> 
+Pinky : Boven 2-10 -> 
+Inky : Rechts 1-6 -> 
+Clyde : Boven 2-10 -> 
+Blinky : Links 17-1 -> 
+Pinky : Boven 1-10 -> 
+Inky : Rechts 1-7 -> 
+Clyde : Boven 1-10 -> 
+Blinky : Stil 17-1 -> O count: 1 decision = Onder
+Pinky : Stil 1-10 -> R count: 1 decision = Rechts
+Inky : Stil 1-8 -> BO count: 2 decision = Onder
+Clyde : Stil 1-10 -> R count: 1 decision = Rechts
+Blinky : Onder 18-1 -> 
+Pinky : Rechts 1-11 -> 
+Inky : Onder 2-8 -> 
+Clyde : Rechts 1-11 -> 
+Blinky : Onder 19-1 -> 
+Pinky : Rechts 1-12 -> 
+Inky : Stil 3-8 -> LR count: 2 decision = Rechts
+Clyde : Rechts 1-12 -> 
+Blinky : Stil 19-1 -> R count: 1 decision = Rechts
+Pinky : Stil 1-13 -> RO count: 2 decision = Onder
+Inky : Rechts 3-9 -> 
+Clyde : Stil 1-13 -> RO count: 2 decision = Onder
+Blinky : Rechts 19-2 -> 
+Pinky : Onder 2-13 -> 
+Inky : Rechts 3-10 -> 
+Clyde : Onder 2-13 -> 
+Blinky : Rechts 19-3 -> 
+Pinky : Stil 3-13 -> LR count: 2 decision = Rechts
+Inky : Stil 3-10 -> B count: 1 decision = Boven
+Clyde : Stil 3-13 -> LR count: 2 decision = Rechts
+Blinky : Stil 19-4 -> RB count: 2 decision = Rechts
+Pinky : Stil 3-14 -> RO count: 2 decision = Rechts
+Inky : Boven 2-10 -> 
+Clyde : Stil 3-14 -> RO count: 2 decision = Rechts
+Blinky : Rechts 19-5 -> 
+Pinky : Rechts 3-15 -> 
+Inky : Boven 1-10 -> 
+Clyde : Rechts 3-15 -> 
+Blinky : Rechts 19-6 -> 
+Pinky : Rechts 3-16 -> 
+Inky : Stil 1-10 -> R count: 1 decision = Rechts
+Clyde : Rechts 3-16 -> 
+Blinky : Stil 19-6 -> L count: 1 decision = Links
+Pinky : Stil 3-17 -> BO count: 2 decision = Onder
+Inky : Rechts 1-11 -> 
+Clyde : Stil 3-17 -> BO count: 2 decision = Onder
+Blinky : Links 19-5 -> 
+Pinky : Onder 4-17 -> 
+Inky : Rechts 1-12 -> 
+Clyde : Onder 4-17 -> 
+Blinky : Stil 19-4 -> LB count: 2 decision = Links
+Pinky : Onder 5-17 -> 
+Inky : Stil 1-13 -> RO count: 2 decision = Onder
+Clyde : Onder 5-17 -> 
+Blinky : Links 19-3 -> 
+Pinky : Stil 5-17 -> L count: 1 decision = Links
+Inky : Onder 2-13 -> 
+Clyde : Stil 5-17 -> L count: 1 decision = Links
+Blinky : Links 19-2 -> 
+Pinky : Links 5-16 -> 
+Inky : Stil 3-13 -> LR count: 2 decision = Rechts
+Clyde : Links 5-16 -> 
+Blinky : Links 19-1 -> 
+Pinky : Links 5-15 -> 
+Inky : Stil 3-14 -> RO count: 2 decision = Rechts
+Clyde : Links 5-15 -> 
+Blinky : Stil 19-1 -> B count: 1 decision = Boven
+Pinky : Stil 5-14 -> BO count: 2 decision = Boven
+Inky : Rechts 3-15 -> 
+Clyde : Stil 5-14 -> BO count: 2 decision = Boven
+Blinky : Boven 18-1 -> 
+Pinky : Boven 4-14 -> 
+Inky : Rechts 3-16 -> 
+Clyde : Boven 4-14 -> 
+Blinky : Boven 17-1 -> 
+Pinky : Stil 3-14 -> LR count: 2 decision = Links
+Inky : Stil 3-17 -> BO count: 2 decision = Onder
+Clyde : Stil 3-14 -> LR count: 2 decision = Links
+Blinky : Stil 17-1 -> R count: 1 decision = Rechts
+Pinky : Stil 3-13 -> LB count: 2 decision = Links
+Inky : Onder 4-17 -> 
+Clyde : Stil 3-13 -> LB count: 2 decision = Links
+Blinky : Rechts 17-2 -> 
+Pinky : Links 3-12 -> 
+Inky : Onder 5-17 -> 
+Clyde : Links 3-12 -> 
+Blinky : Rechts 17-3 -> 
+Pinky : Stil 3-12 -> O count: 1 decision = Onder
+Inky : Stil 5-17 -> L count: 1 decision = Links
+Clyde : Stil 3-12 -> O count: 1 decision = Onder
+Blinky : Stil 17-4 -> BO count: 2 decision = Onder
+Pinky : Onder 4-12 -> 
+Inky : Links 5-16 -> 
+Clyde : Onder 4-12 -> 
+Blinky : Onder 18-4 -> 
+Pinky : Onder 5-12 -> 
+Inky : Links 5-15 -> 
+Clyde : Onder 5-12 -> 
+Blinky : Stil 19-4 -> LR count: 2 decision = Rechts
+Pinky : Stil 5-12 -> L count: 1 decision = Links
+Inky : Stil 5-14 -> BO count: 2 decision = Boven
+Clyde : Stil 5-12 -> L count: 1 decision = Links
+Blinky : Rechts 19-5 -> 
+Pinky : Links 5-11 -> 
+Inky : Boven 4-14 -> 
+Clyde : Links 5-11 -> 
+Blinky : Rechts 19-6 -> 
+Pinky : Links 5-10 -> 
+Inky : Stil 3-14 -> LR count: 2 decision = Links
+Clyde : Links 5-10 -> 
+Blinky : Stil 19-6 -> L count: 1 decision = Links
+Pinky : Stil 5-10 -> O count: 1 decision = Onder
+Inky : Stil 3-13 -> LB count: 2 decision = Links
+Clyde : Stil 5-10 -> O count: 1 decision = Onder
+Blinky : Links 19-5 -> 
+Pinky : Onder 6-10 -> 
+Inky : Links 3-12 -> 
+Clyde : Onder 6-10 -> 
+Blinky : Stil 19-4 -> LB count: 2 decision = Boven
+Pinky : Stil 7-10 -> LR count: 2 decision = Rechts
+Inky : Stil 3-12 -> O count: 1 decision = Onder
+Clyde : Stil 7-10 -> LR count: 2 decision = Rechts
+Blinky : Boven 18-4 -> 
+Pinky : Rechts 7-11 -> 
+Inky : Onder 4-12 -> 
+Clyde : Rechts 7-11 -> 
+Blinky : Stil 17-4 -> LB count: 2 decision = Boven
+Pinky : Rechts 7-12 -> 
+Inky : Onder 5-12 -> 
+Clyde : Rechts 7-12 -> 
+Blinky : Boven 16-4 -> 
+Pinky : Stil 7-12 -> O count: 1 decision = Onder
+Inky : Stil 5-12 -> L count: 1 decision = Links
+Clyde : Stil 7-12 -> O count: 1 decision = Onder
+Blinky : Stil 15-4 -> LR count: 2 decision = Links
+Pinky : Onder 8-12 -> 
+Inky : Links 5-11 -> 
+Clyde : Onder 8-12 -> 
+Blinky : Links 15-3 -> 
+Pinky : Onder 9-12 -> 
+Inky : Links 5-10 -> 
+Clyde : Onder 9-12 -> 
+Blinky : Links 15-2 -> 
+Pinky : Onder 10-12 -> 
+Inky : Stil 5-10 -> O count: 1 decision = Onder
+Clyde : Onder 10-12 -> 
+Blinky : Links 15-1 -> 
+Pinky : Onder 11-12 -> 
+Inky : Onder 6-10 -> 
+Clyde : Onder 11-12 -> 
+Blinky : Stil 15-1 -> B count: 1 decision = Boven
+Pinky : Stil 11-12 -> L count: 1 decision = Links
+Inky : Stil 7-10 -> LR count: 2 decision = Rechts
+Clyde : Stil 11-12 -> L count: 1 decision = Links
+Blinky : Boven 14-1 -> 
+Pinky : Links 11-11 -> 
+Inky : Rechts 7-11 -> 
+Clyde : Links 11-11 -> 
+Blinky : Boven 13-1 -> 
+Pinky : Stil 11-10 -> LO count: 2 decision = Onder
+Inky : Rechts 7-12 -> 
+Clyde : Stil 11-10 -> LO count: 2 decision = Onder
+Blinky : Stil 13-1 -> R count: 1 decision = Rechts
+Pinky : Onder 12-10 -> 
+Inky : Stil 7-12 -> O count: 1 decision = Onder
+Clyde : Onder 12-10 -> 
+Blinky : Stil 13-2 -> RB count: 2 decision = Rechts
+Pinky : Stil 13-10 -> RO count: 2 decision = Onder
+Inky : Onder 8-12 -> 
+Clyde : Stil 13-10 -> RO count: 2 decision = Onder
+Blinky : Rechts 13-3 -> 
+Pinky : Onder 14-10 -> 
+Inky : Onder 9-12 -> 
+Clyde : Onder 14-10 -> 
+Blinky : Stil 13-4 -> RB count: 2 decision = Rechts
+Pinky : Stil 15-10 -> LR count: 2 decision = Rechts
+Inky : Onder 10-12 -> 
+Clyde : Stil 15-10 -> LR count: 2 decision = Rechts
+Blinky : Rechts 13-5 -> 
+Pinky : Rechts 15-11 -> 
+Inky : Onder 11-12 -> 
+Clyde : Rechts 15-11 -> 
+Blinky : Rechts 13-6 -> 
+Pinky : Stil 15-12 -> RO count: 2 decision = Onder
+Inky : Stil 11-12 -> L count: 1 decision = Links
+Clyde : Stil 15-12 -> RO count: 2 decision = Onder
+Blinky : Rechts 13-7 -> 
+Pinky : Onder 16-12 -> 
+Inky : Links 11-11 -> 
+Clyde : Onder 16-12 -> 
+Blinky : Rechts 13-8 -> 
+Pinky : Onder 17-12 -> 
+Inky : Stil 11-10 -> LO count: 2 decision = Onder
+Clyde : Onder 17-12 -> 
+Blinky : Stil 13-8 -> O count: 1 decision = Onder
+Pinky : Stil 17-12 -> L count: 1 decision = Links
+Inky : Onder 12-10 -> 
+Clyde : Stil 17-12 -> L count: 1 decision = Links
+Blinky : Onder 14-8 -> 
+Blinky : Stil 7-9 -> LR count: 2 decision = Rechts
+Pinky : Stil 9-8 -> R count: 1 decision = Rechts
+Clyde : Stil 9-10 -> L count: 1 decision = Links
+Blinky : Stil 7-10 -> RB count: 2 decision = Rechts
+Inky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Rechts 7-11 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Inky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Boven
+Blinky : Rechts 7-12 -> 
+Pinky : Stil 7-9 -> LR count: 2 decision = Links
+Inky : Stil 7-9 -> LR count: 2 decision = Links
+Clyde : Stil 7-9 -> LR count: 2 decision = Links
+Blinky : Stil 7-12 -> O count: 1 decision = Onder
+Pinky : Links 7-8 -> 
+Inky : Links 7-8 -> 
+Clyde : Links 7-8 -> 
+Blinky : Onder 8-12 -> 
+Pinky : Links 7-7 -> 
+Inky : Links 7-7 -> 
+Clyde : Links 7-7 -> 
+Blinky : Onder 9-12 -> 
+Pinky : Links 7-6 -> 
+Inky : Links 7-6 -> 
+Clyde : Links 7-6 -> 
+Blinky : Onder 10-12 -> 
+Pinky : Links 7-5 -> 
+Inky : Links 7-5 -> 
+Clyde : Links 7-5 -> 
+Blinky : Onder 11-12 -> 
+Pinky : Stil 7-4 -> LBO count: 3 decision = Links
+Inky : Stil 7-4 -> LBO count: 3 decision = Links
+Clyde : Stil 7-4 -> LBO count: 3 decision = Links
+Blinky : Stil 11-12 -> L count: 1 decision = Links
+Pinky : Links 7-3 -> 
+Inky : Links 7-3 -> 
+Clyde : Links 7-3 -> 
+Blinky : Links 11-11 -> 
+Pinky : Links 7-2 -> 
+Inky : Links 7-2 -> 
+Clyde : Links 7-2 -> 
+Blinky : Stil 11-10 -> LO count: 2 decision = Onder
+Pinky : Links 7-1 -> 
+Inky : Links 7-1 -> 
+Clyde : Links 7-1 -> 
+Blinky : Onder 12-10 -> 
+Blinky : Stil 13-10 -> RO count: 2 decision = Rechts
+Pinky : Links 7-18 -> 
+Inky : Links 7-18 -> 
+Clyde : Links 7-18 -> 
+Blinky : Rechts 13-11 -> 
+Pinky : Links 7-17 -> 
+Inky : Links 7-17 -> 
+Clyde : Links 7-17 -> 
+Blinky : Rechts 13-12 -> 
+Pinky : Links 7-16 -> 
+Inky : Links 7-16 -> 
+Clyde : Links 7-16 -> 
+Blinky : Rechts 13-13 -> 
+Pinky : Stil 7-16 -> R count: 1 decision = Rechts
+Inky : Stil 7-16 -> R count: 1 decision = Rechts
+Clyde : Stil 7-16 -> R count: 1 decision = Rechts
+Blinky : Stil 13-14 -> RBO count: 3 decision = Onder
+Pinky : Rechts 7-17 -> 
+Inky : Rechts 7-17 -> 
+Clyde : Rechts 7-17 -> 
+Blinky : Onder 14-14 -> 
+Blinky : Stil 15-14 -> LO count: 2 decision = Links
+Pinky : Rechts 7-0 -> 
+Inky : Rechts 7-0 -> 
+Clyde : Rechts 7-0 -> 
+Blinky : Links 15-13 -> 
+Pinky : Rechts 7-1 -> 
+Inky : Rechts 7-1 -> 
+Clyde : Rechts 7-1 -> 
+Blinky : Stil 15-12 -> LO count: 2 decision = Links
+Pinky : Rechts 7-2 -> 
+Inky : Rechts 7-2 -> 
+Clyde : Rechts 7-2 -> 
+Blinky : Links 15-11 -> 
+Pinky : Rechts 7-3 -> 
+Inky : Rechts 7-3 -> 
+Clyde : Rechts 7-3 -> 
+Blinky : Stil 15-10 -> LB count: 2 decision = Links
+Pinky : Stil 9-8 -> R count: 1 decision = Rechts
+Clyde : Stil 9-10 -> L count: 1 decision = Links
+Blinky : Links 7-9 -> 
+Inky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Links 7-8 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Inky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Boven
+Blinky : Links 7-7 -> 
+Clyde : Stil 7-9 -> LR count: 2 decision = Links
+Blinky : Links 7-6 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Inky : Stil 8-9 -> LRBO count: 4 decision = Onder
+Clyde : Links 7-8 -> 
+Blinky : Links 7-5 -> 
+Clyde : Links 7-7 -> 
+Blinky : Stil 7-4 -> LBO count: 3 decision = Onder
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Clyde : Links 7-6 -> 
+Blinky : Onder 8-4 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Clyde : Links 7-5 -> 
+Blinky : Stil 9-4 -> LO count: 2 decision = Onder
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Inky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Clyde : Stil 7-4 -> LBO count: 3 decision = Onder
+Blinky : Onder 10-4 -> 
+Pinky : Stil 7-9 -> LR count: 2 decision = Rechts
+Inky : Stil 7-9 -> LR count: 2 decision = Rechts
+Clyde : Onder 8-4 -> 
+Blinky : Onder 11-4 -> 
+Pinky : Stil 7-10 -> RB count: 2 decision = Boven
+Inky : Stil 7-10 -> RB count: 2 decision = Boven
+Clyde : Stil 9-4 -> LO count: 2 decision = Links
+Blinky : Onder 12-4 -> 
+Pinky : Boven 6-10 -> 
+Inky : Boven 6-10 -> 
+Clyde : Links 9-3 -> 
+Blinky : Stil 13-4 -> LR count: 2 decision = Rechts
+Pinky : Boven 5-10 -> 
+Inky : Boven 5-10 -> 
+Clyde : Links 9-2 -> 
+Blinky : Rechts 13-5 -> 
+Pinky : Stil 5-10 -> R count: 1 decision = Rechts
+Inky : Stil 5-10 -> R count: 1 decision = Rechts
+Clyde : Links 9-1 -> 
+Blinky : Rechts 13-6 -> 
+Pinky : Rechts 5-11 -> 
+Inky : Rechts 5-11 -> 
+Clyde : Stil 9-1 -> O count: 1 decision = Onder
+Blinky : Rechts 13-7 -> 
+Pinky : Rechts 5-12 -> 
+Inky : Rechts 5-12 -> 
+Clyde : Stil 10-1 -> LO count: 2 decision = Onder
+Blinky : Rechts 13-8 -> 
+Pinky : Stil 5-12 -> B count: 1 decision = Boven
+Inky : Stil 5-12 -> B count: 1 decision = Boven
+Clyde : Onder 11-1 -> 
+Blinky : Stil 13-8 -> O count: 1 decision = Onder
+Pinky : Boven 4-12 -> 
+Inky : Boven 4-12 -> 
+Clyde : Stil 11-1 -> R count: 1 decision = Rechts
+Blinky : Onder 14-8 -> 
+Pinky : Boven 3-12 -> 
+Inky : Boven 3-12 -> 
+Clyde : Rechts 11-2 -> 
+Blinky : Stil 15-8 -> LR count: 2 decision = Links
+Pinky : Stil 3-12 -> R count: 1 decision = Rechts
+Inky : Stil 3-12 -> R count: 1 decision = Rechts
+Clyde : Stil 11-2 -> O count: 1 decision = Onder
+Blinky : Links 15-7 -> 
+Pinky : Stil 3-13 -> RB count: 2 decision = Boven
+Inky : Stil 3-13 -> RB count: 2 decision = Boven
+Clyde : Onder 12-2 -> 
+Blinky : Stil 15-6 -> LO count: 2 decision = Onder
+Pinky : Boven 2-13 -> 
+Inky : Boven 2-13 -> 
+Clyde : Stil 13-2 -> LR count: 2 decision = Rechts
+Blinky : Onder 16-6 -> 
+Pinky : Stil 1-13 -> LR count: 2 decision = Rechts
+Inky : Stil 1-13 -> LR count: 2 decision = Rechts
+Clyde : Rechts 13-3 -> 
+Blinky : Onder 17-6 -> 
+Pinky : Rechts 1-14 -> 
+Inky : Rechts 1-14 -> 
+Clyde : Stil 13-4 -> RB count: 2 decision = Rechts
+Blinky : Stil 17-6 -> R count: 1 decision = Rechts
+Pinky : Rechts 1-15 -> 
+Inky : Rechts 1-15 -> 
+Clyde : Rechts 13-5 -> 
+Blinky : Rechts 17-7 -> 
+Pinky : Rechts 1-16 -> 
+Inky : Rechts 1-16 -> 
+Clyde : Rechts 13-6 -> 
+Blinky : Rechts 17-8 -> 
+Pinky : Rechts 1-17 -> 
+Inky : Rechts 1-17 -> 
+Clyde : Rechts 13-7 -> 
+Blinky : Stil 17-8 -> O count: 1 decision = Onder
+Pinky : Stil 1-17 -> O count: 1 decision = Onder
+Inky : Stil 1-17 -> O count: 1 decision = Onder
+Clyde : Rechts 13-8 -> 
+Blinky : Onder 18-8 -> 
+Pinky : Onder 2-17 -> 
+Inky : Onder 2-17 -> 
+Clyde : Stil 13-8 -> O count: 1 decision = Onder
+Blinky : Stil 19-8 -> RO count: 2 decision = Rechts
+Pinky : Stil 3-17 -> LO count: 2 decision = Links
+Inky : Stil 3-17 -> LO count: 2 decision = Links
+Clyde : Onder 14-8 -> 
+Blinky : Rechts 19-9 -> 
+Pinky : Links 3-16 -> 
+Inky : Links 3-16 -> 
+Clyde : Stil 15-8 -> LR count: 2 decision = Rechts
+Blinky : Stil 19-10 -> RB count: 2 decision = Rechts
+Pinky : Links 3-15 -> 
+Inky : Links 3-15 -> 
+Clyde : Rechts 15-9 -> 
+Blinky : Rechts 19-11 -> 
+Pinky : Stil 3-14 -> LO count: 2 decision = Links
+Inky : Stil 3-14 -> LO count: 2 decision = Links
+Clyde : Stil 15-10 -> RB count: 2 decision = Rechts
+Blinky : Rechts 19-12 -> 
+Pinky : Stil 3-13 -> LB count: 2 decision = Links
+Inky : Stil 3-13 -> LB count: 2 decision = Links
+Clyde : Rechts 15-11 -> 
+Blinky : Rechts 19-13 -> 
+Pinky : Links 3-12 -> 
+Inky : Links 3-12 -> 
+Clyde : Stil 15-12 -> RO count: 2 decision = Rechts
+Blinky : Stil 19-14 -> RB count: 2 decision = Boven
+Pinky : Stil 3-12 -> O count: 1 decision = Onder
+Inky : Stil 3-12 -> O count: 1 decision = Onder
+Clyde : Rechts 15-13 -> 
+Blinky : Boven 18-14 -> 
+Pinky : Onder 4-12 -> 
+Inky : Onder 4-12 -> 
+Clyde : Stil 15-14 -> BO count: 2 decision = Onder
+Blinky : Stil 17-14 -> RB count: 2 decision = Boven
+Pinky : Onder 5-12 -> 
+Inky : Onder 5-12 -> 
+Clyde : Onder 16-14 -> 
+Blinky : Boven 16-14 -> 
+Pinky : Stil 5-12 -> L count: 1 decision = Links
+Inky : Stil 5-12 -> L count: 1 decision = Links
+Clyde : Stil 17-14 -> RO count: 2 decision = Rechts
+Blinky : Stil 15-14 -> LB count: 2 decision = Boven
+Pinky : Links 5-11 -> 
+Inky : Links 5-11 -> 
+Clyde : Rechts 17-15 -> 
+Blinky : Boven 14-14 -> 
+Pinky : Links 5-10 -> 
+Inky : Links 5-10 -> 
+Clyde : Stil 17-16 -> RB count: 2 decision = Rechts
+Blinky : Stil 13-14 -> LRB count: 3 decision = Boven
+Pinky : Stil 5-10 -> O count: 1 decision = Onder
+Inky : Stil 5-10 -> O count: 1 decision = Onder
+Clyde : Rechts 17-17 -> 
+Blinky : Boven 12-14 -> 
+Pinky : Onder 6-10 -> 
+Inky : Onder 6-10 -> 
+Clyde : Stil 17-17 -> O count: 1 decision = Onder
+Blinky : Boven 11-14 -> 
+Pinky : Stil 7-10 -> LR count: 2 decision = Links
+Inky : Stil 7-10 -> LR count: 2 decision = Links
+Clyde : Onder 18-17 -> 
+Blinky : Boven 10-14 -> 
+Pinky : Stil 7-9 -> L count: 1 decision = Links
+Inky : Stil 7-9 -> L count: 1 decision = Links
+Clyde : Onder 19-17 -> 
+Blinky : Stil 9-14 -> RB count: 2 decision = Boven
+Pinky : Links 7-8 -> 
+Inky : Links 7-8 -> 
+Clyde : Stil 19-17 -> L count: 1 decision = Links
+Blinky : Boven 8-14 -> 
+Pinky : Links 7-7 -> 
+Inky : Links 7-7 -> 
+Clyde : Links 19-16 -> 
+Blinky : Boven 7-14 -> 
+Pinky : Links 7-6 -> 
+Inky : Links 7-6 -> 
+Clyde : Links 19-15 -> 
+Blinky : Boven 6-14 -> 
+Pinky : Links 7-5 -> 
+Inky : Links 7-5 -> 
+Clyde : Stil 19-14 -> LB count: 2 decision = Links
+Blinky : Stil 5-14 -> RB count: 2 decision = Boven
+Pinky : Stil 7-4 -> LBO count: 3 decision = Boven
+Inky : Stil 7-4 -> LBO count: 3 decision = Boven
+Clyde : Links 19-13 -> 
+Blinky : Boven 4-14 -> 
+Pinky : Boven 6-4 -> 
+Inky : Boven 6-4 -> 
+Clyde : Links 19-12 -> 
+Blinky : Stil 3-14 -> LR count: 2 decision = Rechts
+Pinky : Stil 5-4 -> LB count: 2 decision = Links
+Inky : Stil 5-4 -> LB count: 2 decision = Links
+Clyde : Links 19-11 -> 
+Blinky : Rechts 3-15 -> 
+Pinky : Links 5-3 -> 
+Inky : Links 5-3 -> 
+Clyde : Stil 19-10 -> LB count: 2 decision = Links
+Blinky : Rechts 3-16 -> 
+Pinky : Links 5-2 -> 
+Inky : Links 5-2 -> 
+Clyde : Links 19-9 -> 
+Blinky : Stil 3-17 -> BO count: 2 decision = Onder
+Pinky : Links 5-1 -> 
+Inky : Links 5-1 -> 
+Clyde : Stil 19-8 -> BO count: 2 decision = Boven
+Blinky : Onder 4-17 -> 
+Pinky : Stil 5-1 -> B count: 1 decision = Boven
+Inky : Stil 5-1 -> B count: 1 decision = Boven
+Clyde : Boven 18-8 -> 
+Blinky : Onder 5-17 -> 
+Pinky : Boven 4-1 -> 
+Inky : Boven 4-1 -> 
+Clyde : Boven 17-8 -> 
+Blinky : Stil 5-17 -> L count: 1 decision = Links
+Pinky : Stil 3-1 -> RB count: 2 decision = Boven
+Inky : Stil 3-1 -> RB count: 2 decision = Boven
+Clyde : Stil 17-8 -> L count: 1 decision = Links
+Blinky : Links 5-16 -> 
+Pinky : Boven 2-1 -> 
+Inky : Boven 2-1 -> 
+Clyde : Links 17-7 -> 
+Blinky : Links 5-15 -> 
+Pinky : Boven 1-1 -> 
+Inky : Boven 1-1 -> 
+Clyde : Links 17-6 -> 
+Blinky : Stil 5-14 -> BO count: 2 decision = Boven
+Pinky : Stil 1-1 -> R count: 1 decision = Rechts
+Inky : Stil 1-1 -> R count: 1 decision = Rechts
+Clyde : Stil 17-6 -> B count: 1 decision = Boven
+Blinky : Boven 4-14 -> 
+Pinky : Rechts 1-2 -> 
+Inky : Rechts 1-2 -> 
+Clyde : Boven 16-6 -> 
+Blinky : Stil 3-14 -> LR count: 2 decision = Rechts
+Pinky : Rechts 1-3 -> 
+Inky : Rechts 1-3 -> 
+Clyde : Stil 15-6 -> LR count: 2 decision = Rechts
+Blinky : Rechts 3-15 -> 
+Pinky : Stil 1-4 -> RO count: 2 decision = Rechts
+Inky : Stil 1-4 -> RO count: 2 decision = Rechts
+Clyde : Rechts 15-7 -> 
+Blinky : Rechts 3-16 -> 
+Pinky : Rechts 1-5 -> 
+Inky : Rechts 1-5 -> 
+Clyde : Stil 15-8 -> RB count: 2 decision = Boven
+Blinky : Stil 3-17 -> BO count: 2 decision = Onder
+Pinky : Rechts 1-6 -> 
+Inky : Rechts 1-6 -> 
+Clyde : Boven 14-8 -> 
+Blinky : Onder 4-17 -> 
+Pinky : Rechts 1-7 -> 
+Inky : Rechts 1-7 -> 
+Clyde : Boven 13-8 -> 
+Blinky : Onder 5-17 -> 
+Pinky : Stil 1-8 -> BO count: 2 decision = Onder
+Inky : Stil 1-8 -> BO count: 2 decision = Onder
+Clyde : Stil 13-8 -> L count: 1 decision = Links
+Blinky : Stil 5-17 -> L count: 1 decision = Links
+Pinky : Onder 2-8 -> 
+Inky : Onder 2-8 -> 
+Clyde : Links 13-7 -> 
+Blinky : Links 5-16 -> 
+Pinky : Stil 3-8 -> LR count: 2 decision = Rechts
+Inky : Stil 3-8 -> LR count: 2 decision = Rechts
+Clyde : Links 13-6 -> 
+Blinky : Links 5-15 -> 
+Pinky : Rechts 3-9 -> 
+Inky : Rechts 3-9 -> 
+Clyde : Links 13-5 -> 
+Blinky : Stil 5-14 -> BO count: 2 decision = Boven
+Pinky : Rechts 3-10 -> 
+Inky : Rechts 3-10 -> 
+Clyde : Stil 13-4 -> LB count: 2 decision = Boven
+Blinky : Boven 4-14 -> 
+Pinky : Stil 3-10 -> B count: 1 decision = Boven
+Inky : Stil 3-10 -> B count: 1 decision = Boven
+Clyde : Boven 12-4 -> 
+Blinky : Stil 3-14 -> LR count: 2 decision = Links
+Pinky : Boven 2-10 -> 
+Inky : Boven 2-10 -> 
+Clyde : Boven 11-4 -> 
+Blinky : Stil 3-13 -> LB count: 2 decision = Boven
+Pinky : Boven 1-10 -> 
+Inky : Boven 1-10 -> 
+Clyde : Boven 10-4 -> 
+Blinky : Boven 2-13 -> 
+Pinky : Stil 1-10 -> R count: 1 decision = Rechts
+Inky : Stil 1-10 -> R count: 1 decision = Rechts
+Clyde : Stil 9-4 -> LB count: 2 decision = Links
+Blinky : Stil 1-13 -> LR count: 2 decision = Links
+Pinky : Rechts 1-11 -> 
+Inky : Rechts 1-11 -> 
+Clyde : Links 9-3 -> 
+Blinky : Links 1-12 -> 
+Pinky : Rechts 1-12 -> 
+Inky : Rechts 1-12 -> 
+Clyde : Links 9-2 -> 
+Blinky : Links 1-11 -> 
+Pinky : Stil 1-13 -> RO count: 2 decision = Onder
+Inky : Stil 1-13 -> RO count: 2 decision = Onder
+Clyde : Links 9-1 -> 
+Blinky : Links 1-10 -> 
+Pinky : Onder 2-13 -> 
+Inky : Onder 2-13 -> 
+Clyde : Stil 9-1 -> O count: 1 decision = Onder
+Blinky : Stil 1-10 -> O count: 1 decision = Onder
+Pinky : Stil 3-13 -> LR count: 2 decision = Links
+Inky : Stil 3-13 -> LR count: 2 decision = Links
+Clyde : Stil 10-1 -> LO count: 2 decision = Links
+Blinky : Onder 2-10 -> 
+Pinky : Links 3-12 -> 
+Inky : Links 3-12 -> 
+Blinky : Onder 3-10 -> 
+Pinky : Stil 3-12 -> O count: 1 decision = Onder
+Inky : Stil 3-12 -> O count: 1 decision = Onder
+Clyde : Links 10-18 -> 
+Blinky : Stil 3-10 -> L count: 1 decision = Links
+Pinky : Onder 4-12 -> 
+Inky : Onder 4-12 -> 
+Clyde : Stil 10-17 -> BO count: 2 decision = Boven
+Blinky : Links 3-9 -> 
+Pinky : Onder 5-12 -> 
+Inky : Onder 5-12 -> 
+Clyde : Boven 9-17 -> 
+Blinky : Stil 3-8 -> LB count: 2 decision = Links
+Pinky : Stil 5-12 -> L count: 1 decision = Links
+Inky : Stil 5-12 -> L count: 1 decision = Links
+Clyde : Stil 9-17 -> L count: 1 decision = Links
+Blinky : Links 3-7 -> 
+Pinky : Links 5-11 -> 
+Inky : Links 5-11 -> 
+Clyde : Links 9-16 -> 
+Blinky : Stil 3-6 -> LO count: 2 decision = Onder
+Pinky : Links 5-10 -> 
+Inky : Links 5-10 -> 
+Clyde : Links 9-15 -> 
+Blinky : Onder 4-6 -> 
+Pinky : Stil 5-10 -> O count: 1 decision = Onder
+Inky : Stil 5-10 -> O count: 1 decision = Onder
+Clyde : Stil 9-14 -> BO count: 2 decision = Boven
+Blinky : Onder 5-6 -> 
+Pinky : Onder 6-10 -> 
+Inky : Onder 6-10 -> 
+Clyde : Boven 8-14 -> 
+Blinky : Stil 5-6 -> R count: 1 decision = Rechts
+Pinky : Stil 7-10 -> LR count: 2 decision = Rechts
+Inky : Stil 7-10 -> LR count: 2 decision = Rechts
+Clyde : Boven 7-14 -> 
+Blinky : Rechts 5-7 -> 
+Pinky : Rechts 7-11 -> 
+Inky : Rechts 7-11 -> 
+Clyde : Boven 6-14 -> 
+Blinky : Rechts 5-8 -> 
+Pinky : Rechts 7-12 -> 
+Inky : Rechts 7-12 -> 
+Clyde : Stil 5-14 -> RB count: 2 decision = Rechts
+Blinky : Stil 5-8 -> L count: 1 decision = Links
+Pinky : Stil 7-12 -> O count: 1 decision = Onder
+Inky : Stil 7-12 -> O count: 1 decision = Onder
+Clyde : Rechts 5-15 -> 
+Blinky : Links 5-7 -> 
+Pinky : Onder 8-12 -> 
+Inky : Onder 8-12 -> 
+Clyde : Rechts 5-16 -> 
+Blinky : Links 5-6 -> 
+Pinky : Onder 9-12 -> 
+Inky : Onder 9-12 -> 
+Clyde : Rechts 5-17 -> 
+Blinky : Stil 5-6 -> B count: 1 decision = Boven
+Pinky : Onder 10-12 -> 
+Inky : Onder 10-12 -> 
+Clyde : Stil 5-17 -> B count: 1 decision = Boven
+Blinky : Boven 4-6 -> 
+Pinky : Onder 11-12 -> 
+Inky : Onder 11-12 -> 
+Clyde : Boven 4-17 -> 
+Blinky : Stil 3-6 -> LR count: 2 decision = Rechts
+Pinky : Stil 11-12 -> L count: 1 decision = Links
+Inky : Stil 11-12 -> L count: 1 decision = Links
+Clyde : Stil 3-17 -> LB count: 2 decision = Boven
+Blinky : Rechts 3-7 -> 
+Pinky : Links 11-11 -> 
+Inky : Links 11-11 -> 
+Clyde : Boven 2-17 -> 
+Blinky : Stil 3-8 -> RB count: 2 decision = Boven
+Pinky : Stil 11-10 -> LO count: 2 decision = Onder
+Inky : Stil 11-10 -> LO count: 2 decision = Onder
+Clyde : Boven 1-17 -> 
+Blinky : Boven 2-8 -> 
+Pinky : Onder 12-10 -> 
+Inky : Onder 12-10 -> 
+Clyde : Stil 1-17 -> L count: 1 decision = Links
+Blinky : Stil 1-8 -> LB count: 2 decision = Links
+Pinky : Stil 13-10 -> RO count: 2 decision = Rechts
+Inky : Stil 13-10 -> RO count: 2 decision = Rechts
+Clyde : Links 1-16 -> 
+Blinky : Links 1-7 -> 
+Pinky : Rechts 13-11 -> 
+Inky : Rechts 13-11 -> 
+Clyde : Links 1-15 -> 
+Blinky : Links 1-6 -> 
+Pinky : Rechts 13-12 -> 
+Inky : Rechts 13-12 -> 
+Clyde : Links 1-14 -> 
+Blinky : Links 1-5 -> 
+Pinky : Rechts 13-13 -> 
+Inky : Rechts 13-13 -> 
+Clyde : Stil 1-13 -> LO count: 2 decision = Links
+Blinky : Stil 1-4 -> LO count: 2 decision = Links
+Pinky : Stil 13-14 -> RBO count: 3 decision = Rechts
+Inky : Stil 13-14 -> RBO count: 3 decision = Rechts
+Clyde : Links 1-12 -> 
+Blinky : Links 1-3 -> 
+Pinky : Rechts 13-15 -> 
+Inky : Rechts 13-15 -> 
+Clyde : Links 1-11 -> 
+Blinky : Links 1-2 -> 
+Pinky : Stil 13-16 -> RB count: 2 decision = Boven
+Inky : Stil 13-16 -> RB count: 2 decision = Boven
+Clyde : Links 1-10 -> 
+Blinky : Links 1-1 -> 
+Pinky : Boven 12-16 -> 
+Inky : Boven 12-16 -> 
+Clyde : Stil 1-10 -> O count: 1 decision = Onder
+Blinky : Stil 1-1 -> O count: 1 decision = Onder
+Pinky : Boven 11-16 -> 
+Inky : Boven 11-16 -> 
+Clyde : Onder 2-10 -> 
+Blinky : Onder 2-1 -> 
+Pinky : Stil 11-16 -> R count: 1 decision = Rechts
+Inky : Stil 11-16 -> R count: 1 decision = Rechts
+Clyde : Onder 3-10 -> 
+Blinky : Stil 3-1 -> RO count: 2 decision = Rechts
+Pinky : Rechts 11-17 -> 
+Inky : Rechts 11-17 -> 
+Clyde : Stil 3-10 -> L count: 1 decision = Links
+Blinky : Rechts 3-2 -> 
+Pinky : Stil 11-17 -> B count: 1 decision = Boven
+Inky : Stil 11-17 -> B count: 1 decision = Boven
+Clyde : Links 3-9 -> 
+Blinky : Rechts 3-3 -> 
+Pinky : Stil 10-17 -> RB count: 2 decision = Boven
+Inky : Stil 10-17 -> RB count: 2 decision = Boven
+Clyde : Stil 3-8 -> LB count: 2 decision = Links
+Blinky : Stil 3-4 -> RBO count: 3 decision = Boven
+Pinky : Boven 9-17 -> 
+Inky : Boven 9-17 -> 
+Clyde : Links 3-7 -> 
+Blinky : Boven 2-4 -> 
+Pinky : Stil 9-17 -> L count: 1 decision = Links
+Inky : Stil 9-17 -> L count: 1 decision = Links
+Clyde : Stil 3-6 -> LO count: 2 decision = Onder
+Blinky : Stil 1-4 -> LR count: 2 decision = Links
+Pinky : Links 9-16 -> 
+Inky : Links 9-16 -> 
+Clyde : Onder 4-6 -> 
+Blinky : Links 1-3 -> 
+Pinky : Links 9-15 -> 
+Inky : Links 9-15 -> 
+Clyde : Onder 5-6 -> 
+Blinky : Links 1-2 -> 
+Pinky : Stil 9-14 -> BO count: 2 decision = Boven
+Inky : Stil 9-14 -> BO count: 2 decision = Boven
+Clyde : Stil 5-6 -> R count: 1 decision = Rechts
+Blinky : Links 1-1 -> 
+Pinky : Boven 8-14 -> 
+Inky : Boven 8-14 -> 
+Clyde : Rechts 5-7 -> 
+Blinky : Stil 1-1 -> O count: 1 decision = Onder
+Pinky : Boven 7-14 -> 
+Inky : Boven 7-14 -> 
+Clyde : Rechts 5-8 -> 
+Blinky : Onder 2-1 -> 
+Pinky : Boven 6-14 -> 
+Inky : Boven 6-14 -> 
+Clyde : Stil 5-8 -> L count: 1 decision = Links
+Blinky : Stil 3-1 -> RO count: 2 decision = Onder
+Pinky : Stil 5-14 -> RB count: 2 decision = Rechts
+Inky : Stil 5-14 -> RB count: 2 decision = Rechts
+Clyde : Links 5-7 -> 
+Blinky : Onder 4-1 -> 
+Pinky : Rechts 5-15 -> 
+Inky : Rechts 5-15 -> 
+Clyde : Links 5-6 -> 
+Blinky : Onder 5-1 -> 
+Pinky : Rechts 5-16 -> 
+Inky : Rechts 5-16 -> 
+Clyde : Stil 5-6 -> B count: 1 decision = Boven
+Blinky : Stil 5-1 -> R count: 1 decision = Rechts
+Pinky : Rechts 5-17 -> 
+Inky : Rechts 5-17 -> 
+Clyde : Boven 4-6 -> 
+Blinky : Rechts 5-2 -> 
+Pinky : Stil 5-17 -> B count: 1 decision = Boven
+Inky : Stil 5-17 -> B count: 1 decision = Boven
+Clyde : Stil 3-6 -> LR count: 2 decision = Rechts
+Blinky : Stil 7-9 -> LR count: 2 decision = Links
+Pinky : Stil 9-8 -> R count: 1 decision = Rechts
+Clyde : Stil 9-10 -> L count: 1 decision = Links
+Blinky : Links 7-8 -> 
+Inky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Blinky : Links 7-7 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Links
+Inky : Stil 7-9 -> LR count: 2 decision = Rechts
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Links
+Blinky : Links 7-6 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Stil 7-10 -> RB count: 2 decision = Boven
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Links
+Blinky : Links 7-5 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Boven 6-10 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Stil 7-4 -> LBO count: 3 decision = Links
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Boven 5-10 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Links 7-3 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Links
+Inky : Stil 5-10 -> R count: 1 decision = Rechts
+Blinky : Links 7-2 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Links
+Inky : Rechts 5-11 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Links 7-1 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Inky : Rechts 5-12 -> 
+Pinky : Stil 8-9 -> LRBO count: 4 decision = Boven
+Inky : Stil 5-12 -> B count: 1 decision = Boven
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Links 7-18 -> 
+Pinky : Stil 7-9 -> LR count: 2 decision = Links
+Inky : Boven 4-12 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Links 7-17 -> 
+Pinky : Links 7-8 -> 
+Inky : Boven 3-12 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Links 7-16 -> 
+Pinky : Links 7-7 -> 
+Inky : Stil 3-12 -> R count: 1 decision = Rechts
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Stil 7-16 -> R count: 1 decision = Rechts
+Pinky : Links 7-6 -> 
+Inky : Stil 3-13 -> RB count: 2 decision = Rechts
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Rechts 7-17 -> 
+Pinky : Links 7-5 -> 
+Inky : Stil 3-14 -> RO count: 2 decision = Rechts
+Pinky : Stil 7-4 -> LBO count: 3 decision = Onder
+Inky : Rechts 3-15 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Rechts
+Blinky : Rechts 7-0 -> 
+Pinky : Onder 8-4 -> 
+Inky : Rechts 3-16 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Rechts 7-1 -> 
+Pinky : Stil 9-4 -> LO count: 2 decision = Links
+Inky : Stil 3-17 -> BO count: 2 decision = Boven
+Blinky : Rechts 7-2 -> 
+Pinky : Links 9-3 -> 
+Inky : Boven 2-17 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Rechts 7-3 -> 
+Pinky : Links 9-2 -> 
+Inky : Boven 1-17 -> 
+Blinky : Stil 7-4 -> RBO count: 3 decision = Boven
+Pinky : Links 9-1 -> 
+Inky : Stil 1-17 -> L count: 1 decision = Links
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Onder
+Blinky : Boven 6-4 -> 
+Pinky : Stil 9-1 -> O count: 1 decision = Onder
+Inky : Links 1-16 -> 
+Blinky : Stil 5-4 -> LB count: 2 decision = Boven
+Pinky : Stil 10-1 -> LO count: 2 decision = Onder
+Inky : Links 1-15 -> 
+Clyde : Stil 8-9 -> LRBO count: 4 decision = Boven
+Blinky : Boven 4-4 -> 
+Pinky : Onder 11-1 -> 
+Inky : Links 1-14 -> 
+Clyde : Stil 7-9 -> LR count: 2 decision = Links
+Blinky : Stil 3-4 -> LRB count: 3 decision = Rechts
+Pinky : Stil 11-1 -> R count: 1 decision = Rechts
+Inky : Stil 1-13 -> LO count: 2 decision = Links
+Clyde : Links 7-8 -> 
+Blinky : Rechts 3-5 -> 
+Pinky : Rechts 11-2 -> 
+Inky : Links 1-12 -> 
+Clyde : Links 7-7 -> 
+Blinky : Stil 3-6 -> RO count: 2 decision = Onder
+Pinky : Stil 11-2 -> O count: 1 decision = Onder
+Inky : Links 1-11 -> 
+Clyde : Links 7-6 -> 
+Blinky : Onder 4-6 -> 
+Pinky : Onder 12-2 -> 
+Inky : Links 1-10 -> 
+Clyde : Links 7-5 -> 
+Blinky : Onder 5-6 -> 
+Pinky : Stil 13-2 -> LR count: 2 decision = Links
+Inky : Stil 1-10 -> O count: 1 decision = Onder
+Clyde : Stil 7-4 -> LBO count: 3 decision = Boven
+Blinky : Stil 5-6 -> R count: 1 decision = Rechts
+Pinky : Links 13-1 -> 
+Inky : Onder 2-10 -> 
+Clyde : Boven 6-4 -> 
+Blinky : Rechts 5-7 -> 
+Pinky : Stil 13-1 -> O count: 1 decision = Onder
+Inky : Onder 3-10 -> 
+Clyde : Stil 5-4 -> LB count: 2 decision = Boven
+Blinky : Rechts 5-8 -> 
+Pinky : Onder 14-1 -> 
+Inky : Stil 3-10 -> L count: 1 decision = Links
+Clyde : Boven 4-4 -> 
+Blinky : Stil 5-8 -> L count: 1 decision = Links
+Pinky : Onder 15-1 -> 
+Inky : Links 3-9 -> 
+Clyde : Stil 3-4 -> LRB count: 3 decision = Rechts
+Blinky : Links 5-7 -> 
+Pinky : Stil 15-1 -> R count: 1 decision = Rechts
+Inky : Stil 3-8 -> LB count: 2 decision = Links
+Clyde : Rechts 3-5 -> 
+Blinky : Links 5-6 -> 
+Pinky : Rechts 15-2 -> 
+Inky : Links 3-7 -> 
+Clyde : Stil 3-6 -> RO count: 2 decision = Rechts
+Blinky : Stil 5-6 -> B count: 1 decision = Boven
+Pinky : Rechts 15-3 -> 
+Inky : Stil 3-6 -> LO count: 2 decision = Links
+Clyde : Rechts 3-7 -> 
+Blinky : Boven 4-6 -> 
+Pinky : Stil 15-4 -> RO count: 2 decision = Onder
+Inky : Links 3-5 -> 
+Clyde : Stil 3-8 -> RB count: 2 decision = Rechts
+Blinky : Stil 3-6 -> LR count: 2 decision = Rechts
+Pinky : Onder 16-4 -> 
+Inky : Stil 3-4 -> LBO count: 3 decision = Onder
+Clyde : Rechts 3-9 -> 
+Blinky : Rechts 3-7 -> 
+Pinky : Stil 17-4 -> LO count: 2 decision = Links
+Inky : Onder 4-4 -> 
+Clyde : Rechts 3-10 -> 
+Blinky : Stil 3-8 -> RB count: 2 decision = Rechts
+Pinky : Links 17-3 -> 
+Inky : Stil 5-4 -> LO count: 2 decision = Links
+Clyde : Stil 3-10 -> B count: 1 decision = Boven
+Blinky : Rechts 3-9 -> 
+Pinky : Links 17-2 -> 
+Inky : Links 5-3 -> 
+Clyde : Boven 2-10 -> 
+Blinky : Rechts 3-10 -> 
+Pinky : Links 17-1 -> 
+Inky : Links 5-2 -> 
+Clyde : Boven 1-10 -> 
+Blinky : Stil 3-10 -> B count: 1 decision = Boven
+Pinky : Stil 17-1 -> O count: 1 decision = Onder
+Inky : Links 5-1 -> 
+Clyde : Stil 1-10 -> R count: 1 decision = Rechts
+Blinky : Boven 2-10 -> 
+Pinky : Onder 18-1 -> 
+Inky : Stil 5-1 -> B count: 1 decision = Boven
+Clyde : Rechts 1-11 -> 
+Blinky : Boven 1-10 -> 
+Pinky : Onder 19-1 -> 
+Inky : Boven 4-1 -> 
+Clyde : Rechts 1-12 -> 
+Blinky : Stil 1-10 -> R count: 1 decision = Rechts
+Pinky : Stil 19-1 -> R count: 1 decision = Rechts
+Inky : Stil 3-1 -> RB count: 2 decision = Rechts
+Clyde : Stil 1-13 -> RO count: 2 decision = Onder
+Blinky : Rechts 1-11 -> 
+Pinky : Rechts 19-2 -> 
+Inky : Rechts 3-2 -> 
+Clyde : Onder 2-13 -> 
+Blinky : Rechts 1-12 -> 
+Pinky : Rechts 19-3 -> 
+Inky : Rechts 3-3 -> 
+Clyde : Stil 3-13 -> LR count: 2 decision = Rechts
+Blinky : Stil 1-13 -> RO count: 2 decision = Rechts
+Pinky : Stil 19-4 -> RB count: 2 decision = Boven
+Inky : Stil 3-4 -> RBO count: 3 decision = Rechts
+Clyde : Stil 3-14 -> RO count: 2 decision = Onder
+Blinky : Rechts 1-14 -> 
+Pinky : Boven 18-4 -> 
+Inky : Rechts 3-5 -> 
+Clyde : Onder 4-14 -> 
+Blinky : Rechts 1-15 -> 
+Pinky : Stil 17-4 -> LB count: 2 decision = Boven
+Inky : Stil 3-6 -> RO count: 2 decision = Rechts
+Clyde : Stil 5-14 -> RO count: 2 decision = Onder
+Blinky : Rechts 1-16 -> 
+Pinky : Boven 16-4 -> 
+Inky : Rechts 3-7 -> 
+Clyde : Onder 6-14 -> 
+Blinky : Rechts 1-17 -> 
+Pinky : Stil 15-4 -> LR count: 2 decision = Rechts
+Inky : Stil 3-8 -> RB count: 2 decision = Rechts
+Clyde : Onder 7-14 -> 
+Blinky : Stil 1-17 -> O count: 1 decision = Onder
+Pinky : Rechts 15-5 -> 
+Inky : Rechts 3-9 -> 
+Clyde : Onder 8-14 -> 
+Blinky : Onder 2-17 -> 
+Pinky : Stil 15-6 -> RO count: 2 decision = Onder
+Inky : Rechts 3-10 -> 
+Clyde : Stil 9-14 -> RO count: 2 decision = Rechts
+Blinky : Stil 3-17 -> LO count: 2 decision = Onder
+Pinky : Onder 16-6 -> 
+Inky : Stil 3-10 -> B count: 1 decision = Boven
+Clyde : Rechts 9-15 -> 
+Blinky : Onder 4-17 -> 
+Pinky : Onder 17-6 -> 
+Inky : Boven 2-10 -> 
+Clyde : Rechts 9-16 -> 
+Blinky : Onder 5-17 -> 
+Pinky : Stil 17-6 -> R count: 1 decision = Rechts
+Inky : Boven 1-10 -> 
+Clyde : Rechts 9-17 -> 
+Blinky : Stil 5-17 -> L count: 1 decision = Links
+Pinky : Rechts 17-7 -> 
+Inky : Stil 1-10 -> R count: 1 decision = Rechts
+Clyde : Stil 9-17 -> O count: 1 decision = Onder
+Blinky : Links 5-16 -> 
+Pinky : Rechts 17-8 -> 
+Inky : Rechts 1-11 -> 
+Clyde : Stil 10-17 -> RO count: 2 decision = Rechts
+Blinky : Links 5-15 -> 
+Pinky : Stil 17-8 -> O count: 1 decision = Onder
+Inky : Rechts 1-12 -> 
+Blinky : Stil 5-14 -> BO count: 2 decision = Onder
+Pinky : Onder 18-8 -> 
+Inky : Stil 1-13 -> RO count: 2 decision = Rechts
+Clyde : Rechts 10-0 -> 
+Blinky : Onder 6-14 -> 
+Pinky : Stil 19-8 -> RO count: 2 decision = Onder
+Inky : Rechts 1-14 -> 
+Clyde : Stil 10-1 -> BO count: 2 decision = Onder
+Blinky : Onder 7-14 -> 
+Inky : Rechts 1-15 -> 
+Clyde : Onder 11-1 -> 
+Blinky : Onder 8-14 -> 
+Pinky : Onder 0-8 -> 
+Inky : Rechts 1-16 -> 
+Clyde : Stil 11-1 -> R count: 1 decision = Rechts
+Blinky : Stil 9-14 -> RO count: 2 decision = Rechts
+Pinky : Stil 1-8 -> LO count: 2 decision = Links
+Inky : Rechts 1-17 -> 
+Clyde : Rechts 11-2 -> 
+Blinky : Rechts 9-15 -> 
+Pinky : Links 1-7 -> 
+Inky : Stil 1-17 -> O count: 1 decision = Onder
+Clyde : Stil 11-2 -> O count: 1 decision = Onder
+Blinky : Rechts 9-16 -> 
+Pinky : Links 1-6 -> 
+Inky : Onder 2-17 -> 
+Clyde : Onder 12-2 -> 
+Blinky : Rechts 9-17 -> 
+Pinky : Links 1-5 -> 
+Inky : Stil 3-17 -> LO count: 2 decision = Onder
+Clyde : Stil 13-2 -> LR count: 2 decision = Rechts
+Blinky : Stil 9-17 -> O count: 1 decision = Onder
+Pinky : Stil 1-4 -> LO count: 2 decision = Onder
+Inky : Onder 4-17 -> 
+Clyde : Rechts 13-3 -> 
+Blinky : Stil 10-17 -> RO count: 2 decision = Onder
+Pinky : Onder 2-4 -> 
+Inky : Onder 5-17 -> 
+Clyde : Stil 13-4 -> RB count: 2 decision = Rechts
+Blinky : Onder 11-17 -> 
+Pinky : Stil 3-4 -> LRO count: 3 decision = Rechts
+Inky : Stil 5-17 -> L count: 1 decision = Links
+Clyde : Rechts 13-5 -> 
+Blinky : Stil 11-17 -> L count: 1 decision = Links
+Pinky : Rechts 3-5 -> 
+Inky : Links 5-16 -> 
+Clyde : Rechts 13-6 -> 
+Blinky : Links 11-16 -> 
+Pinky : Stil 3-6 -> RO count: 2 decision = Rechts
+Inky : Links 5-15 -> 
+Clyde : Rechts 13-7 -> 
+Blinky : Stil 11-16 -> O count: 1 decision = Onder
+Pinky : Rechts 3-7 -> 
+Inky : Stil 5-14 -> BO count: 2 decision = Onder
+Clyde : Rechts 13-8 -> 
+Blinky : Onder 12-16 -> 
+Pinky : Stil 3-8 -> RB count: 2 decision = Rechts
+Inky : Onder 6-14 -> 
+Clyde : Stil 13-8 -> O count: 1 decision = Onder
+Blinky : Stil 13-16 -> LR count: 2 decision = Rechts
+Pinky : Rechts 3-9 -> 
+Inky : Onder 7-14 -> 
+Clyde : Onder 14-8 -> 
+Blinky : Rechts 13-17 -> 
+Pinky : Rechts 3-10 -> 
+Inky : Onder 8-14 -> 
+Clyde : Stil 15-8 -> LR count: 2 decision = Links
+Blinky : Stil 13-17 -> O count: 1 decision = Onder
+Pinky : Stil 3-10 -> B count: 1 decision = Boven
+Inky : Stil 9-14 -> RO count: 2 decision = Onder
+Clyde : Links 15-7 -> 
+Blinky : Onder 14-17 -> 
+Pinky : Boven 2-10 -> 
+Inky : Onder 10-14 -> 
+Clyde : Stil 15-6 -> LO count: 2 decision = Links
+Blinky : Onder 15-17 -> 
+Pinky : Boven 1-10 -> 
+Inky : Onder 11-14 -> 
+Clyde : Links 15-5 -> 
+Blinky : Stil 15-17 -> L count: 1 decision = Links
+Pinky : Stil 1-10 -> R count: 1 decision = Rechts
+Inky : Onder 12-14 -> 
+Clyde : Stil 15-4 -> LO count: 2 decision = Onder
+Blinky : Links 15-16 -> 
+Pinky : Rechts 1-11 -> 
+Inky : Stil 13-14 -> LRO count: 3 decision = Links
+Clyde : Onder 16-4 -> 
+Blinky : Stil 15-16 -> O count: 1 decision = Onder
+Pinky : Rechts 1-12 -> 
+Inky : Links 13-13 -> 
+Clyde : Stil 17-4 -> LO count: 2 decision = Links
+Blinky : Onder 16-16 -> 
+Pinky : Stil 1-13 -> RO count: 2 decision = Rechts
+Inky : Links 13-12 -> 
+Clyde : Links 17-3 -> 
+Blinky : Stil 17-16 -> LR count: 2 decision = Links
+Pinky : Rechts 1-14 -> 
+Inky : Links 13-11 -> 
+Clyde : Links 17-2 -> 
+Blinky : Links 17-15 -> 
+Pinky : Rechts 1-15 -> 
+Inky : Stil 13-10 -> BO count: 2 decision = Onder
+Clyde : Links 17-1 -> 
+Blinky : Stil 17-14 -> BO count: 2 decision = Boven
+Pinky : Rechts 1-16 -> 
+Inky : Onder 14-10 -> 
+Clyde : Stil 17-1 -> O count: 1 decision = Onder
+Blinky : Boven 16-14 -> 
+Pinky : Rechts 1-17 -> 
+Inky : Stil 15-10 -> LR count: 2 decision = Links
+Clyde : Onder 18-1 -> 
+Blinky : Stil 15-14 -> LB count: 2 decision = Links
+Pinky : Stil 1-17 -> O count: 1 decision = Onder
+Inky : Links 15-9 -> 
+Clyde : Onder 19-1 -> 
+Blinky : Links 15-13 -> 
+Pinky : Onder 2-17 -> 
+Inky : Stil 15-8 -> LB count: 2 decision = Boven
+Clyde : Stil 19-1 -> R count: 1 decision = Rechts
+Blinky : Stil 15-12 -> LO count: 2 decision = Onder
+Pinky : Stil 3-17 -> LO count: 2 decision = Links
+Inky : Boven 14-8 -> 
+Clyde : Rechts 19-2 -> 
+Blinky : Onder 16-12 -> 
+Pinky : Links 3-16 -> 
+Inky : Boven 13-8 -> 
+Clyde : Rechts 19-3 -> 
+Blinky : Onder 17-12 -> 
+Pinky : Links 3-15 -> 
+Inky : Stil 13-8 -> L count: 1 decision = Links
+Clyde : Stil 19-4 -> RB count: 2 decision = Rechts
+Blinky : Stil 17-12 -> L count: 1 decision = Links
+Pinky : Stil 3-14 -> LO count: 2 decision = Onder
+Inky : Links 13-7 -> 
+Clyde : Rechts 19-5 -> 
+Blinky : Links 17-11 -> 
+Pinky : Onder 4-14 -> 
+Inky : Links 13-6 -> 
+Clyde : Rechts 19-6 -> 
+Blinky : Links 17-10 -> 
+Pinky : Stil 5-14 -> RO count: 2 decision = Rechts
+Inky : Links 13-5 -> 
+Clyde : Stil 19-6 -> L count: 1 decision = Links
+Blinky : Stil 17-10 -> O count: 1 decision = Onder
+Pinky : Rechts 5-15 -> 
+Inky : Stil 13-4 -> LB count: 2 decision = Boven
+Clyde : Links 19-5 -> 
+Blinky : Onder 18-10 -> 
+Pinky : Rechts 5-16 -> 
+Inky : Boven 12-4 -> 
+Clyde : Stil 19-4 -> LB count: 2 decision = Links
+Blinky : Stil 19-10 -> LR count: 2 decision = Rechts
+Pinky : Rechts 5-17 -> 
+Inky : Boven 11-4 -> 
+Clyde : Links 19-3 -> 
+Blinky : Rechts 19-11 -> 
+Pinky : Stil 5-17 -> B count: 1 decision = Boven
+Inky : Boven 10-4 -> 
+Clyde : Links 19-2 -> 
+Blinky : Rechts 19-12 -> 
+Pinky : Boven 4-17 -> 
+Inky : Stil 9-4 -> LB count: 2 decision = Links
+Clyde : Links 19-1 -> 
+Blinky : Rechts 19-13 -> 
+Pinky : Stil 3-17 -> LB count: 2 decision = Boven
+Inky : Links 9-3 -> 
+Clyde : Stil 19-1 -> B count: 1 decision = Boven
+Blinky : Stil 19-14 -> RB count: 2 decision = Rechts
+Pinky : Boven 2-17 -> 
+Inky : Links 9-2 -> 
+Clyde : Boven 18-1 -> 
+Blinky : Rechts 19-15 -> 
+Pinky : Boven 1-17 -> 
+Inky : Links 9-1 -> 
+Clyde : Boven 17-1 -> 
+Pinky : Stil 1-17 -> L count: 1 decision = Links
+Inky : Stil 9-1 -> O count: 1 decision = Onder
+Clyde : Stil 17-1 -> R count: 1 decision = Rechts
+Pinky : Links 1-16 -> 
+Inky : Stil 10-1 -> LO count: 2 decision = Onder
+Clyde : Rechts 17-2 -> 
+Pinky : Links 1-15 -> 
+Inky : Onder 11-1 -> 
+Clyde : Rechts 17-3 -> 
+Pinky : Links 1-14 -> 
+Inky : Stil 11-1 -> R count: 1 decision = Rechts
+Clyde : Stil 17-4 -> BO count: 2 decision = Onder
+Pinky : Stil 1-13 -> LO count: 2 decision = Onder
+Inky : Rechts 11-2 -> 
+Clyde : Onder 18-4 -> 
+Pinky : Onder 2-13 -> 
+Inky : Stil 11-2 -> O count: 1 decision = Onder
+Clyde : Stil 19-4 -> LR count: 2 decision = Rechts
+Pinky : Stil 3-13 -> LR count: 2 decision = Links
+Inky : Onder 12-2 -> 
+Clyde : Rechts 19-5 -> 
+Pinky : Links 3-12 -> 
+Inky : Stil 13-2 -> LR count: 2 decision = Rechts
+Clyde : Rechts 19-6 -> 
+Pinky : Stil 3-12 -> O count: 1 decision = Onder
+Inky : Rechts 13-3 -> 
+Clyde : Stil 19-6 -> L count: 1 decision = Links
+Pinky : Onder 4-12 -> 
+Inky : Stil 13-4 -> RB count: 2 decision = Boven
+Clyde : Links 19-5 -> 
+Pinky : Onder 5-12 -> 
+Inky : Boven 12-4 -> 
+Clyde : Stil 19-4 -> LB count: 2 decision = Boven
+Pinky : Stil 5-12 -> L count: 1 decision = Links
+Inky : Boven 11-4 -> 
+Clyde : Boven 18-4 -> 
+Pinky : Links 5-11 -> 
+Inky : Boven 10-4 -> 
+Clyde : Stil 17-4 -> LB count: 2 decision = Boven
+Pinky : Links 5-10 -> 
+Inky : Stil 9-4 -> LB count: 2 decision = Links
+Clyde : Boven 16-4 -> 
+Pinky : Stil 5-10 -> O count: 1 decision = Onder
+Inky : Links 9-3 -> 
+Clyde : Stil 15-4 -> LR count: 2 decision = Links
+Pinky : Onder 6-10 -> 
+Inky : Links 9-2 -> 
+Clyde : Links 15-3 -> 
+Blinky : Rechts 7-9 -> 
+Pinky : Stil 7-10 -> LR count: 2 decision = Links
+Inky : Links 9-1 -> 
+Clyde : Links 15-2 -> 
+Blinky : Stil 7-10 -> RB count: 2 decision = Boven
+Pinky : Stil 7-9 -> L count: 1 decision = Links
+Inky : Stil 9-1 -> O count: 1 decision = Onder
+Clyde : Links 15-1 -> 
+Blinky : Boven 6-10 -> 
+Pinky : Links 7-8 -> 
+Inky : Stil 10-1 -> LO count: 2 decision = Onder
+Clyde : Stil 15-1 -> B count: 1 decision = Boven
+Blinky : Boven 5-10 -> 
+Pinky : Links 7-7 -> 
+Inky : Onder 11-1 -> 
+Clyde : Boven 14-1 -> 
+Blinky : Stil 5-10 -> R count: 1 decision = Rechts
+Pinky : Links 7-6 -> 
+Inky : Stil 11-1 -> R count: 1 decision = Rechts
+Clyde : Boven 13-1 -> 
+Blinky : Rechts 5-11 -> 
+Pinky : Links 7-5 -> 
+Inky : Rechts 11-2 -> 
+Clyde : Stil 13-1 -> R count: 1 decision = Rechts
+Blinky : Rechts 5-12 -> 
+Pinky : Stil 7-4 -> LBO count: 3 decision = Onder
+Inky : Stil 11-2 -> O count: 1 decision = Onder
+Clyde : Stil 13-2 -> RB count: 2 decision = Boven
+Blinky : Stil 5-12 -> B count: 1 decision = Boven
+Pinky : Onder 8-4 -> 
+Inky : Onder 12-2 -> 
+Clyde : Boven 12-2 -> 
+Blinky : Boven 4-12 -> 
+Pinky : Stil 9-4 -> LO count: 2 decision = Onder
+Inky : Stil 13-2 -> LR count: 2 decision = Links
+Clyde : Boven 11-2 -> 
+Blinky : Boven 3-12 -> 
+Pinky : Onder 10-4 -> 
+Inky : Links 13-1 -> 
+Clyde : Stil 11-2 -> L count: 1 decision = Links
+Blinky : Stil 3-12 -> R count: 1 decision = Rechts
+Pinky : Onder 11-4 -> 
+Inky : Stil 13-1 -> O count: 1 decision = Onder
+Clyde : Links 11-1 -> 
+Blinky : Stil 3-13 -> RB count: 2 decision = Boven
+Pinky : Onder 12-4 -> 
+Inky : Onder 14-1 -> 
+Clyde : Stil 11-1 -> B count: 1 decision = Boven
+Blinky : Boven 2-13 -> 
+Pinky : Stil 13-4 -> LR count: 2 decision = Links
+Inky : Onder 15-1 -> 
+Clyde : Stil 10-1 -> LB count: 2 decision = Links
